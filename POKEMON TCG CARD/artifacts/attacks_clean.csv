@@ -1,0 +1,1560 @@
+Card ID,Card Name,Move Name,Cost,cost_total,damage_base,damage_mod,dmg,dmg_per_energy
+21,Scrafty,Nab ’n’ Dash,●,1,0,none,0,0.0
+21,Scrafty,High Jump Kick,{D}●●,3,100,flat,100,33.333333333333336
+22,Hippopotas,Push Down,{F},1,10,flat,10,10.0
+23,Hippowdon,Ram,{F}{F},2,60,flat,60,30.0
+23,Hippowdon,Super Sandstorm,{F}{F}●,3,150,flat,150,50.0
+24,Team Rocket's Kangaskhan ex,"
+Comet Punch",●●,2,30,multiply,60,30.0
+24,Team Rocket's Kangaskhan ex,Wicked Impact,●●●,3,120,flat,120,40.0
+25,Pinsir,Slow Crunch,{G}●,2,0,none,0,0.0
+25,Pinsir,Superpowered Horns,{G}●●,3,100,flat,100,33.333333333333336
+26,Leafeon,Leaflet Blessings,●,1,0,none,0,0.0
+26,Leafeon,Solar Beam,{G}●,2,70,flat,70,35.0
+27,Iron Leaves,Recovery Net,{G},1,0,none,0,0.0
+27,Iron Leaves,Avenging Edge,{G}●●,3,100,flat,100,33.333333333333336
+28,Poltchageist,Hook,{G},1,10,flat,10,10.0
+29,Sinistcha ex,Re-Brew,●,1,0,none,0,0.0
+29,Sinistcha ex,Matcha Splash,{G}●,2,120,flat,120,60.0
+30,Magcargo ex,Hot Magma,{R}●,2,70,flat,70,35.0
+30,Magcargo ex,Ground Burn,{R}{R}●,3,140,flat,140,46.666666666666664
+31,Chi-Yu,Allure,●,1,0,none,0,0.0
+31,Chi-Yu,Ground Melter,{R}●,2,60,flat,60,30.0
+32,Glaceon,Permeating Chill,{W},1,30,flat,30,30.0
+32,Glaceon,Icicle Missile,{W}●,2,70,flat,70,35.0
+33,Froakie,Flock,{W},1,0,none,0,0.0
+33,Froakie,Flop,{W},1,10,flat,10,10.0
+34,Frogadier,Numbing Water,{W},1,20,flat,20,20.0
+35,Walking Wake,Aurora Gain,{W},1,20,flat,20,20.0
+35,Walking Wake,Undulating Slice,{W}{W}●,3,20,multiply,40,13.333333333333334
+36,Morpeko,Pick and Stick,{L},1,0,none,0,0.0
+37,Iron Thorns ex,Volt Cyclone,{L}●●,3,140,flat,140,46.666666666666664
+38,Girafarig,Dual Headbutt,●,1,30,flat,30,30.0
+39,Enamorus,Heart Sign,●,1,30,flat,30,30.0
+39,Enamorus,Love Resonance,{P}●●,3,80,flat,80,26.666666666666668
+40,Greninja ex,Shinobi Blade,{W},1,170,flat,170,170.0
+40,Greninja ex,Mirage Barrage,{W}●●,3,0,none,0,0.0
+41,Ting-Lu,Ground Crasher,{F},1,30,flat,30,30.0
+41,Ting-Lu,Hammer In,{F}{F}●,3,110,flat,110,36.666666666666664
+42,Applin,Find a Friend,●,1,0,none,0,0.0
+42,Applin,Rolling Tackle,{G}{R},2,30,flat,30,15.0
+43,Eevee,Ascension,●,1,0,none,0,0.0
+43,Eevee,Quick Attack,●●●,3,20,flat,20,6.666666666666667
+44,Bloodmoon Ursaluna ex,Blood Moon,●●●●●,5,240,flat,240,48.0
+45,Shaymin,Pinpoint Dive,{G},1,0,none,0,0.0
+45,Shaymin,Rear Kick,●●,2,50,flat,50,25.0
+46,Gouging Fire ex,Heat Blast,{R}●,2,60,flat,60,30.0
+46,Gouging Fire ex,Blaze Blitz,{R}{R}●,3,260,flat,260,86.66666666666667
+47,Totodile,Big Bite,{W},1,10,flat,10,10.0
+48,Croconaw,Reverse Thrust,{W},1,30,flat,30,30.0
+49,Feraligatr,Giant Wave,{W}{W},2,160,flat,160,80.0
+50,Wiglett,Lucky Find,{W},1,0,none,0,0.0
+50,Wiglett,Aqua Bomb,{W}{W},2,40,flat,40,20.0
+51,Palafin,Vanguard Punch,{W},1,130,flat,130,130.0
+51,Palafin,Double Hit,{W}●●,3,90,multiply,180,60.0
+52,Wugtrio ex,Tricolor Pump,{W},1,0,none,0,0.0
+52,Wugtrio ex,Numbing Hold,{W}{W},2,120,flat,120,60.0
+53,Marill,Ball Roll,●,1,10,multiply,20,20.0
+53,Marill,Magical Shot,{P}●●,3,40,flat,40,13.333333333333334
+54,Bronzor,Mirror Attack,{P},1,10,flat,10,10.0
+55,Bronzong,Evolution Jammer,{P},1,30,flat,30,30.0
+55,Bronzong,Super Psy Bolt,{P}●●,3,100,flat,100,33.333333333333336
+56,Flutter Mane,Hex Hurl,●●●,3,90,flat,90,30.0
+57,Relicanth,Razor Fin,{F}●,2,30,flat,30,15.0
+58,Great Tusk,Land Collapse,●●,2,0,none,0,0.0
+58,Great Tusk,Giant Tusk,{F}{F}●●,4,160,flat,160,40.0
+59,Gastly,Mysterious Beam,{D},1,0,none,0,0.0
+59,Gastly,Suffocating Gas,{D}{D},2,30,flat,30,15.0
+60,Haunter,Super Poison Breath,{D}{D},2,30,flat,30,15.0
+61,Roaring Moon,Vengeance Fletching,{D}{D},2,70,flat,70,35.0
+61,Roaring Moon,Speed Wing,{D}●●●,4,120,flat,120,30.0
+62,Koraidon,Primordial Beatdown,{F}●,2,30,multiply,60,30.0
+62,Koraidon,Shred,{R}{F}●,3,130,flat,130,43.333333333333336
+63,Raging Bolt ex,Burst Roar,●,1,0,none,0,0.0
+63,Raging Bolt ex,Bellowing Thunder,{L}{F},2,70,multiply,140,70.0
+64,Hoothoot,Silent Wing,●●,2,20,flat,20,10.0
+65,Dunsparce,Gnaw,●,1,10,flat,10,10.0
+65,Dunsparce,Dig,●●,2,30,flat,30,15.0
+66,Dudunsparce,Land Crush,●●●,3,90,flat,90,30.0
+67,Pineco,Ram,●●●,3,50,flat,50,16.666666666666668
+68,Seedot,Rigidify,{G},1,0,none,0,0.0
+68,Seedot,Hang Down,●●,2,20,flat,20,10.0
+69,Nuzleaf,Corkscrew Punch,{G},1,20,flat,20,20.0
+69,Nuzleaf,Comet Slap,●●,2,30,multiply,60,30.0
+70,Shiftry,Expelling Tornado,{G},1,0,none,0,0.0
+70,Shiftry,Energy Loop,●●,2,140,flat,140,70.0
+71,Deerling,Flop,●,1,10,flat,10,10.0
+71,Deerling,Leaf Litter Tackle,{G}●●,3,40,flat,40,13.333333333333334
+72,Sawsbuck,Superpowered Horns,{G}●●,3,110,flat,110,36.666666666666664
+73,Rellor,Slight Intrusion,●,1,30,flat,30,30.0
+74,Rabsca,Psychic,{G},1,10,flat,10,10.0
+75,Iron Leaves ex,Prism Edge,{G}{G}●,3,180,flat,180,60.0
+76,Slugma,Roasting Heat,{R},1,10,flat,10,10.0
+77,Litten,Fake Out,{R},1,10,flat,10,10.0
+78,Torracat,Bite,{R},1,30,flat,30,30.0
+78,Torracat,Flare Strike,{R}●●,3,80,flat,80,26.666666666666668
+79,Incineroar ex,Blaze Blast,{R}●●●●,5,240,flat,240,48.0
+80,Iron Crown ex,Twin Shotels,{P}●●,3,0,none,0,0.0
+81,Drilbur,Sand Spray,{F}●,2,20,flat,20,10.0
+82,Excadrill,Mud Shot,●,1,20,flat,20,20.0
+82,Excadrill,Wild Tackle,{F}{F}●,3,180,flat,180,60.0
+83,Farigiraf ex,Dirty Beam,{P}●●,3,160,flat,160,53.333333333333336
+84,Scizor ex,Steel Wing,●●,2,70,flat,70,35.0
+84,Scizor ex,Cross Breaker,{M}{M},2,120,multiply,240,120.0
+85,Beldum,Dig Claws,{M},1,10,flat,10,10.0
+85,Beldum,Iron Tackle,{M}●●,3,50,flat,50,16.666666666666668
+86,Metang,Beam,{M}●●,3,60,flat,60,20.0
+87,Miraidon,Peak Acceleration,●,1,40,flat,40,40.0
+87,Miraidon,Sparking Strike,{L}{L}{P},3,160,flat,160,53.333333333333336
+88,Volbeat,Quick Sign,●,1,0,none,0,0.0
+88,Volbeat,Coordinated Strike,●●,2,20,flat,20,10.0
+89,Grookey,Smash Kick,{G},1,10,flat,10,10.0
+89,Grookey,Branch Poke,{G}{G},2,30,flat,30,15.0
+90,Thwackey,Beat,{G}{G},2,50,flat,50,25.0
+91,Rillaboom,Drum Beating,{G},1,60,flat,60,60.0
+91,Rillaboom,Wood Hammer,{G}{G},2,180,flat,180,90.0
+92,Applin,Tumbling Attack,{G},1,10,flat,10,10.0
+93,Dipplin,Do the Wave,{G},1,20,multiply,40,40.0
+94,Sinistcha,Cursed Drop,{G},1,0,none,0,0.0
+94,Sinistcha,Spill the Tea,{G},1,70,multiply,140,140.0
+95,Teal Mask Ogerpon,Mountain Stroll,●,1,0,none,0,0.0
+95,Teal Mask Ogerpon,Ogre Comeback,{G}●,2,20,flat,20,10.0
+96,Teal Mask Ogerpon ex,Myriad Leaf Shower,{G}{G}{G},3,30,flat,30,10.0
+97,Litwick,Call for Family,{R},1,0,none,0,0.0
+97,Litwick,Live Coal,{R}●,2,20,flat,20,10.0
+98,Chandelure,Mind Ruler,{R},1,30,multiply,60,60.0
+99,Hearthflame Mask Ogerpon ex,Wrathful Hearth,{R}●●,3,20,multiply,40,13.333333333333334
+99,Hearthflame Mask Ogerpon ex,Dynamic Blaze,{R}{R}{R},3,140,flat,140,46.666666666666664
+100,Goldeen,Whirlpool,●●,2,10,flat,10,5.0
+101,Jynx,Inviting Kiss,●,1,0,none,0,0.0
+101,Jynx,Icy Snow,{W},1,30,flat,30,30.0
+102,Milotic,Hydro Splash,{W}●●,3,100,flat,100,33.333333333333336
+103,Snorunt,Astonish,{W}●,2,20,flat,20,10.0
+104,Froslass,Frost Smash,{W}●,2,60,flat,60,30.0
+105,Finizen,Aqua Slash,{W},1,30,flat,30,30.0
+106,Palafin,Wave Splash,{W}●,2,30,flat,30,15.0
+107,Palafin ex,Giga Impact,{W},1,250,flat,250,250.0
+108,Wellspring Mask Ogerpon ex,Sob,●,1,20,flat,20,20.0
+108,Wellspring Mask Ogerpon ex,Torrential Pump,{W}●●,3,100,flat,100,33.333333333333336
+109,Abra,Beam,{P},1,10,flat,10,10.0
+110,Slurpuff,Slurp Slurp,{P}●,2,90,multiply,180,90.0
+111,Sandygast,Sand Attack,{P},1,10,flat,10,10.0
+111,Sandygast,Spooky Shot,{P}●●,3,30,flat,30,10.0
+112,Munkidori,Mind Bend,{P}●,2,60,flat,60,30.0
+113,Timburr,Best Punch,{F},1,40,flat,40,40.0
+114,Gurdurr,Knuckle Punch,{F},1,20,flat,20,20.0
+114,Gurdurr,Superpower,{F}●●,3,50,flat,50,16.666666666666668
+115,Conkeldurr,Tantrum,{F},1,80,flat,80,80.0
+115,Conkeldurr,Gutsy Swing,{F}●●●,4,250,flat,250,62.5
+116,Okidogi,Good Punch,{F}{F},2,70,flat,70,35.0
+117,Cornerstone Mask Ogerpon ex,Demolish,{F}●●,3,140,flat,140,46.666666666666664
+118,Heatran,Steel Burst,{M}●●,3,50,multiply,100,33.333333333333336
+119,Dreepy,Petty Grudge,{P},1,10,flat,10,10.0
+119,Dreepy,Bite,{R}{P},2,40,flat,40,20.0
+120,Drakloak,Dragon Headbutt,{R}{P},2,70,flat,70,35.0
+121,Dragapult ex,Jet Headbutt,●,1,70,flat,70,70.0
+121,Dragapult ex,Phantom Dive,{R}{P},2,200,flat,200,100.0
+122,Tatsugiri,Surf,{R}{W},2,50,flat,50,25.0
+123,Farfetch'd,Mach Cut,●,1,30,flat,30,30.0
+124,Chansey,Lucky Attachment,●,1,0,none,0,0.0
+124,Chansey,Boundless Power,●●●,3,80,flat,80,26.666666666666668
+125,Blissey ex,Return,●●●,3,180,flat,180,60.0
+126,Galvantula,Shocking Web,{G}●,2,50,flat,50,25.0
+127,Rowlet,Add On,●,1,0,none,0,0.0
+127,Rowlet,Leafage,{G},1,10,flat,10,10.0
+128,Dartrix,United Wings,●,1,20,multiply,40,40.0
+128,Dartrix,Cutting Wind,{G},1,30,flat,30,30.0
+129,Decidueye,Stock Up on Feathers,●,1,0,none,0,0.0
+129,Decidueye,Power Shot,{G},1,170,flat,170,170.0
+130,Revavroom ex,Accelerator Flash,{M},1,20,flat,20,20.0
+130,Revavroom ex,Shattering Speed,{M}{M}{M},3,250,flat,250,83.33333333333333
+131,Duskull,Come and Get You,{P},1,0,none,0,0.0
+131,Duskull,Mumble,{P}{P},2,30,flat,30,15.0
+132,Dusclops,Will-O-Wisp,{P}{P},2,50,flat,50,25.0
+133,Dusknoir,Shadow Bind,{P}{P}●,3,150,flat,150,50.0
+134,Sylveon,Mystical Return,{P},1,0,none,0,0.0
+134,Sylveon,Disarming Voice,{P}●●,3,90,flat,90,30.0
+135,Bloodmoon Ursaluna,Mad Bite,{F}{F}●,3,100,flat,100,33.333333333333336
+136,Zorua,Stampede,●,1,10,flat,10,10.0
+136,Zorua,Double Scratch,{D}●,2,20,multiply,40,20.0
+137,Zoroark,Illusory Hijacking,●●,2,60,multiply,120,60.0
+137,Zoroark,Claw Slash,{D}●●,3,110,flat,110,36.666666666666664
+138,Okidogi ex,Poisonous Musculature,●,1,0,none,0,0.0
+138,Okidogi ex,Chain-Crazed,{D}{D}●,3,130,flat,130,43.333333333333336
+139,Munkidori ex,Dirty Headbutt,{D}{D}●,3,190,flat,190,63.333333333333336
+140,Fezandipiti ex,Cruel Arrow,●●●,3,0,none,0,0.0
+141,Pecharunt ex,Irritated Outburst,{D}{D},2,60,multiply,120,60.0
+142,Genesect,Magnetic Blast,{M}●●,3,100,flat,100,33.333333333333336
+143,Varoom,Rigidify,{M},1,0,none,0,0.0
+143,Varoom,Headbutt Bounce,{M}{M},2,20,flat,20,10.0
+144,Kyurem,Trifrost,{W}{W}{M}{M}●,5,0,none,0,0.0
+145,Eevee,Colorful Catch,●,1,0,none,0,0.0
+145,Eevee,Headbutt,●●,2,20,flat,20,10.0
+146,Lileep,Bind Down,{G},1,50,flat,50,50.0
+147,Cradily,Miasma Wind,{G},1,100,multiply,200,200.0
+148,Mow Rotom,Reaping Dash,●,1,30,flat,30,30.0
+149,Applin,Spray Fluid,{G},1,20,flat,20,20.0
+150,Hydrapple ex,Syrup Storm,●●,2,30,flat,30,15.0
+151,Scorbunny,Quick Attack,●,1,10,flat,10,10.0
+152,Raboot,Low Sweep,{R},1,30,flat,30,30.0
+152,Raboot,Combustion,{R}●●,3,60,flat,60,20.0
+153,Cinderace ex,Flare Strike,{R}●●,3,280,flat,280,93.33333333333333
+153,Cinderace ex,Garnet Volley,{R}{F}{D},3,0,none,0,0.0
+154,Lapras ex,Power Splash,{W},1,40,multiply,80,80.0
+154,Lapras ex,Larimar Rain,{W}{P}{M},3,0,none,0,0.0
+155,Carracosta,Tidal Wave,{W}{W},2,150,flat,150,75.0
+156,Crabominable,Haymaker,{W}●●●●,5,250,flat,250,50.0
+157,Chewtle,Headbutt,●●●,3,60,flat,60,20.0
+158,Drednaw,Hard Crunch,●●●,3,80,flat,80,26.666666666666668
+159,Veluza,Sonic Edge,●●●●,4,110,flat,110,27.5
+160,Joltik,Jolting Charge,●,1,0,none,0,0.0
+161,Galvantula ex,Charged Web,{L}●,2,110,flat,110,55.0
+161,Galvantula ex,Fulgurite,{G}{L}{F},3,180,flat,180,60.0
+162,Slowpoke,Dangle Tail,●,1,0,none,0,0.0
+162,Slowpoke,Tackle,{P}●,2,30,flat,30,15.0
+163,Slowking,Seek Inspiration,{P}●,2,0,none,0,0.0
+163,Slowking,Super Psy Bolt,{P}{P}●,3,120,flat,120,40.0
+164,Comfey,Flower Shower,{P},1,0,none,0,0.0
+164,Comfey,Play Rough,{P},1,20,flat,20,20.0
+165,Klink,Allure,●,1,0,none,0,0.0
+165,Klink,Beam,●●,2,20,flat,20,10.0
+166,Klang,Iron Tackle,●●,2,60,flat,60,30.0
+167,Klinklang,Hyper Ray,●●,2,130,flat,130,65.0
+168,Meltan,Knickknack Carrying,{M},1,0,none,0,0.0
+168,Meltan,Ram,{M}●,2,30,flat,30,15.0
+169,Duraludon,Hammer In,{M},1,30,flat,30,30.0
+169,Duraludon,Raging Hammer,{M}{M}●,3,80,flat,80,26.666666666666668
+170,Archaludon,Iron Blaster,{M}{M}●,3,160,flat,160,53.333333333333336
+171,Raging Bolt,Thunderburst Storm,{L}{F},2,0,none,0,0.0
+171,Raging Bolt,Dragon Headbutt,{L}{F}●,3,130,flat,130,43.333333333333336
+172,Hoothoot,Triple Stab,●,1,10,multiply,20,20.0
+173,Noctowl,Speed Wing,●●,2,60,flat,60,30.0
+174,Fan Rotom,Assault Landing,●,1,70,flat,70,70.0
+175,Bouffalant,Boundless Power,●●●,3,130,flat,130,43.333333333333336
+176,Terapagos ex,Unified Beatdown,●●,2,30,multiply,60,30.0
+176,Terapagos ex,Crown Opal,{G}{W}{L},3,180,flat,180,60.0
+177,Exeggcute,Precocious Evolution,●,1,0,none,0,0.0
+178,Zarude,Leaf Drain,{G},1,20,flat,20,20.0
+178,Zarude,Jungle Whip,{G}{G}●,3,80,flat,80,26.666666666666668
+179,Black Kyurem ex,Ice Age,●●●,3,90,flat,90,30.0
+179,Black Kyurem ex,Black Frost,{W}{W}●●,4,250,flat,250,62.5
+180,Bruxish,Big Bite,{W}●,2,50,flat,50,25.0
+181,Quaxwell,Aqua Edge,{W},1,40,flat,40,40.0
+182,Quaquaval,Hydro Splash,{W}●,2,120,flat,120,60.0
+183,Smoochum,Delightful Kiss,No cost,0,0,none,0,0.0
+184,Latias ex,Eon Blade,{P}{P}●,3,200,flat,200,66.66666666666667
+185,Flittle,Splashing Dodge,●,1,10,flat,10,10.0
+186,Gimmighoul,Minor Errand-Running,●,1,0,none,0,0.0
+186,Gimmighoul,Tackle,●●●,3,50,flat,50,16.666666666666668
+187,Trapinch,Call for Family,●,1,0,none,0,0.0
+187,Trapinch,Bite,{F}●,2,20,flat,20,10.0
+188,Vibrava,Screech,●,1,0,none,0,0.0
+188,Vibrava,Cutting Wind,{F}●,2,50,flat,50,25.0
+189,Flygon ex,Reversing Storm,{F},1,130,flat,130,130.0
+189,Flygon ex,Sonic Peridot,{W}{F}{M},3,0,none,0,0.0
+190,Archaludon ex,Metal Defender,{M}{M}{M},3,220,flat,220,73.33333333333333
+191,Gholdengo,Strike It Rich,{M},1,30,flat,30,30.0
+191,Gholdengo,Surf Back,●●●,3,100,flat,100,33.333333333333336
+192,Iron Crown,Deleting Slash,{M}●,2,40,flat,40,20.0
+192,Iron Crown,Slicing Blade,{M}●●,3,100,flat,100,33.333333333333336
+193,Alolan Exeggutor ex,Tropical Frenzy,{G}{W},2,150,flat,150,75.0
+193,Alolan Exeggutor ex,Swinging Sphene,{G}{W}{F},3,0,none,0,0.0
+194,Altaria,Humming Charge,{W},1,0,none,0,0.0
+194,Altaria,Cotton Wings,{W}{M},2,100,flat,100,50.0
+195,Dialga,Time Manipulation,●,1,0,none,0,0.0
+195,Dialga,Buster Tail,{P}{M}●,3,160,flat,160,53.333333333333336
+196,Turtonator,Fully Singe,{R},1,0,none,0,0.0
+196,Turtonator,Steaming Stomp,{F}●●,3,100,flat,100,33.333333333333336
+197,Swablu,Disarming Voice,●,1,10,flat,10,10.0
+198,Durant ex,Vengeful Crush,{G}●●,3,120,flat,120,40.0
+199,Scatterbug,Call for Family,●,1,0,none,0,0.0
+200,Spewpa,Wander About,●,1,0,none,0,0.0
+200,Spewpa,Tackle,{G},1,30,flat,30,30.0
+201,Wo-Chien,Hazardous Greed,{G}●,2,20,flat,20,10.0
+201,Wo-Chien,Entangling Whip,{G}{G}●,3,130,flat,130,43.333333333333336
+202,Victini,Flare,{R}●,2,30,flat,30,15.0
+203,Skeledirge,Torcherto,{R}●,2,60,flat,60,30.0
+204,Charcadet,Light Punch,{R},1,10,flat,10,10.0
+204,Charcadet,Flamethrower,{R}{R}●,3,70,flat,70,23.333333333333332
+205,Scovillain ex,Spicy Rage,{R}{R},2,10,flat,10,5.0
+206,Feebas,Leap Out,●,1,0,none,0,0.0
+207,Milotic ex,Hypno Splash,{W}●●,3,160,flat,160,53.333333333333336
+208,Shellos,Sprinkle Water,●●,2,30,flat,30,15.0
+209,Chien-Pao,Icicle Loop,{W}{W}●,3,120,flat,120,40.0
+210,Pikachu ex,Topaz Bolt,{G}{L}{M},3,300,flat,300,100.0
+211,Magneton,Electric Ball,{L}●,2,40,flat,40,20.0
+212,Rotom,Crushing Pulse,{L},1,0,none,0,0.0
+212,Rotom,Energy Short,{L},1,20,multiply,40,40.0
+213,Tapu Koko,Summon Lightning,●,1,0,none,0,0.0
+213,Tapu Koko,Prize Count,{L}{L}●,3,90,flat,90,30.0
+214,Togekiss,Speed Wing,●●●,3,140,flat,140,46.666666666666664
+215,Uxie,Painful Memories,{P},1,0,none,0,0.0
+216,Mesprit,Full Heart,●,1,0,none,0,0.0
+216,Mesprit,Guardian Burst,{P}{P},2,160,flat,160,80.0
+217,Azelf,Neurokinesis,{P}●,2,10,flat,10,5.0
+218,Yamask,Mumble,{P},1,10,flat,10,10.0
+218,Yamask,Petty Grudge,{P}●,2,20,flat,20,10.0
+219,Cofagrigus,Law of the Underworld,{P},1,0,none,0,0.0
+219,Cofagrigus,Spooky Shot,{P}●●,3,100,flat,100,33.333333333333336
+220,Espurr,See Through,●,1,0,none,0,0.0
+220,Espurr,Psyshot,{P}●,2,20,flat,20,10.0
+221,Meowstic,Psyshot,{P}●●,3,80,flat,80,26.666666666666668
+222,Dedenne,Electromagnetic Sonar,●,1,0,none,0,0.0
+222,Dedenne,Gnaw,{P},1,30,flat,30,30.0
+223,PalossandEX,Tera,,0,0,none,0,0.0
+223,PalossandEX,Sand Tomb,●●●,3,160,flat,160,53.333333333333336
+223,PalossandEX,Barite Jail,{W}{P}{F},3,0,none,0,0.0
+224,Annihilape,Tantrum,{F},1,130,flat,130,130.0
+224,Annihilape,Destined Fight,{F}●,2,0,none,0,0.0
+225,Gastrodon,Mud Shot,{F}●●,3,80,flat,80,26.666666666666668
+226,Koraidon,Unrelenting Onslaught,●●,2,30,flat,30,15.0
+226,Koraidon,Hammer In,{F}{F}●,3,110,flat,110,36.666666666666664
+227,Deino,Stomp Off,{D},1,0,none,0,0.0
+227,Deino,Bite,{D}●,2,20,flat,20,10.0
+228,Zweilous,Stomp Off,{D},1,0,none,0,0.0
+228,Zweilous,Darkness Fang,{D}●●,3,60,flat,60,20.0
+229,Hydreigon ex,Crashing Headbutt,{D}●,2,200,flat,200,100.0
+229,Hydreigon ex,Obsidian,{P}{D}{M}●,4,130,flat,130,32.5
+230,Pecharunt,Poison Chain,{D}●,2,10,flat,10,5.0
+231,Tatsugiri ex,Surprise Pump,{R}{W},2,100,flat,100,50.0
+231,Tatsugiri ex,Cinnabar Lure,{R}{W}{D},3,0,none,0,0.0
+232,Slaking ex,Great Swing,●●,2,280,flat,280,140.0
+233,Bouffalant,Ready to Ram,●●,2,40,flat,40,20.0
+233,Bouffalant,Smashing Headbutt,●●●●,4,150,flat,150,37.5
+234,Terapagos,Prism Charge,●,1,0,none,0,0.0
+234,Terapagos,Hard Tackle,●●●,3,100,flat,100,33.333333333333336
+235,Budew,Itchy Pollen,No cost,0,10,flat,10,10.0
+236,Leafeon ex,Verdant Storm,{G}●,2,60,multiply,120,60.0
+236,Leafeon ex,Moss Agate,{G}{R}{W},3,230,flat,230,76.66666666666667
+237,Cottonee,Triple Spin,{G},1,10,multiply,20,20.0
+238,Whimsicott,Seed Bomb,{G},1,40,flat,40,40.0
+239,Flareon ex,Burning Charge,{R}●,2,130,flat,130,65.0
+239,Flareon ex,Carnelian,{R}{W}{L},3,280,flat,280,93.33333333333333
+240,Seaking,Rapid Draw,●,1,60,flat,60,60.0
+241,Vaporeon ex,Severe Squall,{W}●,2,0,none,0,0.0
+241,Vaporeon ex,Aquamarine,{R}{W}{L},3,280,flat,280,93.33333333333333
+242,Feebas,Flail,{W},1,10,multiply,20,20.0
+243,Glaceon ex,Frost Bullet,{W}●,2,110,flat,110,55.0
+243,Glaceon ex,Euclase,{G}{W}{D},3,0,none,0,0.0
+244,Jolteon ex,Flashing Spear,{L}●,2,60,flat,60,30.0
+244,Jolteon ex,Dravite,{R}{W}{L},3,280,flat,280,93.33333333333333
+245,Alakazam,Strange Hacking,{P},1,0,none,0,0.0
+245,Alakazam,Psychic,{P},1,10,flat,10,10.0
+246,Espeon ex,Psych Out,{P}●●,3,160,flat,160,53.333333333333336
+246,Espeon ex,Amazez,{G}{P}{D},3,0,none,0,0.0
+247,Swirlix,Sneaky Placement,{P},1,0,none,0,0.0
+248,Umbreon ex,Moon Mirage,{D}●●,3,160,flat,160,53.333333333333336
+248,Umbreon ex,Onyx,{L}{P}{D},3,0,none,0,0.0
+249,Eevee ex,Coruscating Quartz,{R}{W}{L},3,200,flat,200,66.66666666666667
+250,Hoothoot,Tackle,●●,2,20,flat,20,10.0
+251,Regigigas,Jewel Breaker,●●●●,4,100,flat,100,25.0
+252,Caterpie,Bug Bite,{G},1,20,flat,20,20.0
+253,Metapod,Harden,{G},1,0,none,0,0.0
+254,Butterfree,Scale Hurricane,{G},1,60,multiply,120,120.0
+255,Maractus,Corner,●,1,20,flat,20,20.0
+256,Magmortar,Searing Flame,{R}{R}●,3,90,flat,90,30.0
+257,N’s Darumaka,Rolling Tackle,●●,2,20,flat,20,10.0
+257,N’s Darumaka,Flare,{R}{R}●,3,50,flat,50,16.666666666666668
+258,N’s Darmanitan,Back Draft,●●,2,30,multiply,60,30.0
+258,N’s Darmanitan,Flamebody Cannon,{R}{R}●,3,90,flat,90,30.0
+259,Volcanion ex,Scorching Cyclone,{R}{R}●,3,160,flat,160,53.333333333333336
+260,Lotad,Water Gun,{W},1,20,flat,20,20.0
+261,Lombre,Aqua Slash,{W}{W},2,70,flat,70,35.0
+262,Ludicolo,Hydro Splash,{W}{W}●,3,130,flat,130,43.333333333333336
+263,Wailmer,Surf,●●●,3,60,flat,60,20.0
+264,Wailord,Hydro Pump,●●●●,4,10,flat,10,2.5
+265,Iono’s Voltorb,Voltaic Chain,●●,2,20,flat,20,10.0
+266,Iono’s Electrode,Thump-Thump Boom,{L}{L},2,0,none,0,0.0
+266,Iono’s Electrode,Electric Ball,{L}{L}●,3,100,flat,100,33.333333333333336
+267,N’s Joltik,Zapping Short,●●,2,30,flat,30,15.0
+268,Iono’s Tadbulb,Tiny Charge,{L}●,2,30,flat,30,15.0
+269,Iono’s Bellibolt ex,Thunderous Bolt,{L}{L}{L}●,4,230,flat,230,57.5
+270,Iono’s Wattrel,Quick Attack,{L},1,10,flat,10,10.0
+271,Iono’s Kilowattrel,Mach Bolt,{L}●●,3,70,flat,70,23.333333333333332
+272,Lillie’s Clefairy ex,Full Moon Rondo,{P}●,2,20,flat,20,10.0
+273,Banette,Cursed Words,{P},1,0,none,0,0.0
+273,Banette,Spooky Shot,{P}●,2,70,flat,70,35.0
+274,Beldum,Spinning Attack,{P},1,10,flat,10,10.0
+274,Beldum,Beam,{P}{P},2,30,flat,30,15.0
+275,Metang,Psypunch,{P},1,30,flat,30,30.0
+275,Metang,Zen Headbutt,{P}{P},2,50,flat,50,25.0
+276,Metagross,Wrack Down,{P},1,60,flat,60,60.0
+276,Metagross,Conjoined Beams,{P}{P},2,130,flat,130,65.0
+277,N’s Sigilyph,Psychic Sphere,{P},1,20,flat,20,20.0
+277,N’s Sigilyph,Victory Symbol,{P}●●,3,0,none,0,0.0
+278,Lillie’s Cutiefly,Hold Still,{P},1,0,none,0,0.0
+279,Lillie’s Ribombee,Magical Shot,{P},1,50,flat,50,50.0
+280,Lillie’s Comfey,Inviting Flowers,●,1,0,none,0,0.0
+280,Lillie’s Comfey,Fade Out,{P},1,30,flat,30,30.0
+281,Swinub,Call for Family,●,1,0,none,0,0.0
+281,Swinub,Lunge Out,{F},1,10,flat,10,10.0
+282,Piloswine,Strength,●,1,20,flat,20,20.0
+282,Piloswine,Impaling Tusk,{F}{F},2,50,flat,50,25.0
+283,Mamoswine ex,Rumbling March,{F}{F},2,180,flat,180,90.0
+284,Larvitar,Crunch,●●,2,20,flat,20,10.0
+285,Pupitar,Take Down,●●,2,60,flat,60,30.0
+286,Rockruff,Dig It Up,●,1,0,none,0,0.0
+286,Rockruff,Stampede,●●,2,20,flat,20,10.0
+287,Lycanroc,Clamping Fangs,●●●,3,40,flat,40,13.333333333333334
+288,Hop’s Silicobra,Turf Maker,●,1,0,none,0,0.0
+288,Hop’s Silicobra,Gnaw,{F}●,2,20,flat,20,10.0
+289,Hop’s Sandaconda,Rumble,{F}●,2,30,flat,30,15.0
+289,Hop’s Sandaconda,Break Ground,{F}●●,3,140,flat,140,46.666666666666664
+290,Tyranitar,Cracking Stomp,{D}●,2,150,flat,150,75.0
+291,N’s Purrloin,Thieving Swipe,{D}●,2,30,flat,30,15.0
+292,N’s Zorua,Scratch,{D},1,20,flat,20,20.0
+293,N’s Zoroark ex,Night Joker,{D}{D},2,0,none,0,0.0
+294,N’s Klink,Double Spin,●,1,10,multiply,20,20.0
+295,N’s Klang,Spinning Gears,●,1,20,flat,20,20.0
+295,N’s Klang,Confront,{M}●,2,40,flat,40,20.0
+296,N’s Klinklang,Magnetic Blast,●,1,50,flat,50,50.0
+296,N’s Klinklang,Triple Smash,{M}{M}●,3,120,multiply,240,80.0
+297,Magearna,Spike Draw,●,1,20,flat,20,20.0
+298,Hop’s Corviknight,Shoot Through,●,1,50,flat,50,50.0
+298,Hop’s Corviknight,Steel Wing,{M}{M}●,3,150,flat,150,50.0
+299,Hop’s Zacian ex,Insta-Strike,●,1,30,flat,30,30.0
+299,Hop’s Zacian ex,Brave Slash,{M}{M}{M}●,4,240,flat,240,60.0
+300,Bagon,Bite,●,1,10,flat,10,10.0
+300,Bagon,Reckless Charge,{R}{W},2,50,flat,50,25.0
+301,Shelgon,Guard Press,●●,2,30,flat,30,15.0
+301,Shelgon,Heavy Impact,{R}{W}●,3,80,flat,80,26.666666666666668
+302,Salamence ex,Wide Blast,{R}●●,3,0,none,0,0.0
+302,Salamence ex,Dragon Impact,{R}{W}●●,4,300,flat,300,75.0
+303,N’s Reshiram,Powerful Rage,{R}{L},2,20,multiply,40,20.0
+303,N’s Reshiram,Virtuous Flame,{R}{R}{L}●,4,170,flat,170,42.5
+304,Hop’s Snorlax,Dynamic Press,●●●,3,140,flat,140,46.666666666666664
+305,Dunsparce,Trading Places,●,1,0,none,0,0.0
+305,Dunsparce,Ram,●●,2,20,flat,20,10.0
+306,Dudunsparce ex,Tenacious Tail,●,1,60,multiply,120,120.0
+306,Dudunsparce ex,Destructive Drill,●●●,3,150,flat,150,50.0
+307,Hop’s Rookidee,Intimidating Stare,●,1,0,none,0,0.0
+307,Hop’s Rookidee,Peck,●●,2,20,flat,20,10.0
+308,Hop’s Corvisquire,Speed Dive,●,1,30,flat,30,30.0
+308,Hop’s Corvisquire,Razor Wing,●●●,3,80,flat,80,26.666666666666668
+309,Hop’s Wooloo,Smash Kick,●●●,3,50,flat,50,16.666666666666668
+310,Hop’s Dubwool,Headbutt,●●●,3,80,flat,80,26.666666666666668
+311,Hop’s Cramorant,Fickle Spitting,●,1,120,flat,120,120.0
+312,Sandy Shocks,Magnetic Burst,{F},1,20,flat,20,20.0
+312,Sandy Shocks,Power Gem,{F}●,2,60,flat,60,30.0
+313,Miraidon ex,Repulsion Bolt,{L}{P},2,60,flat,60,30.0
+313,Miraidon ex,Cyber Drive,{L}{P}●,3,220,flat,220,73.33333333333333
+314,Marill,Rollout,●,1,10,flat,10,10.0
+315,Azumarill,Double-Edge,{P}{P}{P}{P},4,230,flat,230,57.5
+316,Sylveon ex,Magical Charm,{P}●●,3,160,flat,160,53.333333333333336
+316,Sylveon ex,Angelite,{W}{L}{P},3,0,none,0,0.0
+317,Eevee,Reckless Charge,●●,2,30,flat,30,15.0
+318,Ho-Oh,Flap,{R}●,2,50,flat,50,25.0
+318,Ho-Oh,Shining Blaze,{R}{R}●,3,100,flat,100,33.333333333333336
+319,Charcadet,Will-O-Wisp,{R},1,20,flat,20,20.0
+320,Ceruledge ex,Abyssal Flames,{R},1,30,flat,30,30.0
+320,Ceruledge ex,Raging Amethyst,{R}{P}{M},3,280,flat,280,93.33333333333333
+321,Petilil,Leaf Step,{G}●,2,30,flat,30,15.0
+322,Lilligant,Spinning Attack,{G}●●,3,60,flat,60,20.0
+323,Nymble,Rear Kick,●,1,20,flat,20,20.0
+324,Torchic,Scratch,{R}●,2,30,flat,30,15.0
+325,Combusken,Slash,{R}●,2,50,flat,50,25.0
+326,Blaziken ex,Smolder-sault,{R}●,2,200,flat,200,100.0
+327,Slowpoke,Water Gun,{W},1,10,flat,10,10.0
+327,Slowpoke,Tail Whap,{W}●,2,30,flat,30,15.0
+328,Pikachu ex,Tail Whap,●,1,30,flat,30,30.0
+328,Pikachu ex,Thunder,{L}{L}●,3,220,flat,220,73.33333333333333
+329,Tapu Koko ex,Linked Lightning,{L}●,2,60,flat,60,30.0
+330,Sylveon,Magical Shot,{P}●●,3,100,flat,100,33.333333333333336
+331,XerneasEX,Aurora Beam,{P}●,2,50,flat,50,25.0
+331,XerneasEX,Rising Horns,{P}{P}●,3,120,flat,120,40.0
+332,Dhelmise,Bind Down,{P}●●,3,60,flat,60,20.0
+332,Dhelmise,Anchor Smash,{P}{P}●●,4,130,flat,130,32.5
+333,Riolu,Quick Attack,{F},1,10,flat,10,10.0
+334,Sneasel,Claw Slash,{D},1,20,flat,20,20.0
+335,Bronzor,Hammer In,{M}●,2,20,flat,20,10.0
+336,Zacian ex,Steel Armament,●,1,20,flat,20,20.0
+336,Zacian ex,Slashing Strike,{M}{M}●,3,210,flat,210,70.0
+337,LugiaEX,Hyper Whirlpool,●●●,3,140,flat,140,46.666666666666664
+338,Ethan's Pinsir,Vise Grip,{G},1,20,flat,20,20.0
+338,Ethan's Pinsir,Rallying Horn,●●●,3,70,flat,70,23.333333333333332
+339,Yanma,Whirlwind,●,1,0,none,0,0.0
+339,Yanma,Razor Wing,{G}●,2,30,flat,30,15.0
+340,Yanmega ex,Jet Cyclone,{G}{G}{G}●,4,210,flat,210,52.5
+341,Cynthia's Roselia,Spike Sting,●,1,20,flat,20,20.0
+342,Cynthia's Roserade,Leaf Step,{G}●●,3,80,flat,80,26.666666666666668
+343,Shaymin,Smash Kick,●●,2,30,flat,30,15.0
+344,Dwebble,Ascension,●,1,0,none,0,0.0
+345,Crustle,Superb Scissors,{G}●●,3,120,flat,120,40.0
+346,Applin,Mini Drain,{G},1,10,flat,10,10.0
+347,Dipplin,Energy Loop,{G},1,50,flat,50,50.0
+348,Hydrapple,Hydra Breath,{G},1,0,none,0,0.0
+348,Hydrapple,Whip Smash,{G}●●,3,140,flat,140,46.666666666666664
+349,Teal Mask Ogerpon,Grass Kagura,●,1,0,none,0,0.0
+349,Teal Mask Ogerpon,Ogre’s Hammer,{G}{G}●,3,120,flat,120,40.0
+350,Ponyta,Double Headbutt,●,1,10,multiply,20,20.0
+351,Rapidash,Fire Mane,{R}●,2,60,flat,60,30.0
+352,Ethan's Cyndaquil,Ember,{R},1,30,flat,30,30.0
+353,Ethan's Quilava,Combustion,{R},1,40,flat,40,40.0
+354,Ethan's Typhlosion,Buddy Blast,{R},1,40,flat,40,40.0
+354,Ethan's Typhlosion,Steam Artillery,{R}{R}●,3,160,flat,160,53.333333333333336
+355,Ethan's Slugma,Steady Firebreathing,{R},1,20,flat,20,20.0
+356,Ethan's Magcargo,Lava Burst,{R}{R}{R},3,70,multiply,140,46.666666666666664
+357,Ethan's Ho-Oh ex,Shining Feathers,{R}{R}{R}{R},4,160,flat,160,40.0
+358,Hearthflame Mask Ogerpon,Fire Kagura,●,1,0,none,0,0.0
+358,Hearthflame Mask Ogerpon,Searing Flame,{R}{R}●,3,80,flat,80,26.666666666666668
+359,Misty's Psyduck,Sprinkle Water,{W},1,30,flat,30,30.0
+360,Misty's Staryu,Bubble Beam,{W},1,20,flat,20,20.0
+361,Misty's Starmie,Abrupt Flash,{W},1,60,flat,60,60.0
+362,Misty's Magikarp,Splash,{W},1,10,flat,10,10.0
+363,Misty's Gyarados,Splashing Panic,{W},1,70,multiply,140,140.0
+363,Misty's Gyarados,Waterfall,{W}{W}●,3,120,flat,120,40.0
+364,Misty's Lapras,Swim Together,{W},1,0,none,0,0.0
+364,Misty's Lapras,Surf,{W}●,2,60,flat,60,30.0
+365,Cynthia's Feebas,Undulate,●,1,10,flat,10,10.0
+366,Cynthia's Milotic,Aqua Split,{W}●,2,60,flat,60,30.0
+367,Buizel,Tail Whap,●,1,10,flat,10,10.0
+367,Buizel,Wave Splash,{W}●●,3,30,flat,30,10.0
+368,Floatzel,Whirlpool,●●,2,30,flat,30,15.0
+368,Floatzel,Aqua Slash,{W}●●,3,140,flat,140,46.666666666666664
+369,Dondozo ex,Avenging Billow,{W}●,2,30,flat,30,15.0
+369,Dondozo ex,Dynamic Dive,{W}{W}●●,4,120,flat,120,30.0
+370,Wellspring Mask Ogerpon,Water Kagura,●,1,0,none,0,0.0
+370,Wellspring Mask Ogerpon,Bubble Drain,{W}{W}●,3,100,flat,100,33.333333333333336
+371,Electabuzz,Electroslug,{L}●,2,50,flat,50,25.0
+372,Electivire ex,Dual Bolt,{L}●,2,0,none,0,0.0
+372,Electivire ex,High-Voltage Press,{L}{L}●,3,180,flat,180,60.0
+373,Ethan's Pichu,Zapping Draw,No cost,0,30,flat,30,30.0
+374,Electrike,Rear Kick,●,1,10,flat,10,10.0
+374,Electrike,Tiny Bolt,{L}●,2,30,flat,30,15.0
+375,Manectric,Zap Kick,●,1,30,flat,30,30.0
+375,Manectric,Flash Impact,{L}●,2,120,flat,120,60.0
+376,Rotom,Astonish,{L},1,20,flat,20,20.0
+376,Rotom,Gadget Show,●●,2,30,multiply,60,30.0
+377,Zeraora,Scratch,●,1,20,flat,20,20.0
+377,Zeraora,Thunder Raid,{L}{L}{L},3,0,none,0,0.0
+378,Ethan's Sudowoodo,Impound,{F},1,20,flat,20,20.0
+378,Ethan's Sudowoodo,Try to Imitate,●●,2,0,none,0,0.0
+379,Cynthia's Gible,Rock Hurl,{F},1,20,flat,20,20.0
+380,Cynthia's Gabite,Dragonslice,{F},1,40,flat,40,40.0
+381,Cynthia's Garchomp ex,Corkscrew Dive,{F},1,100,flat,100,100.0
+381,Cynthia's Garchomp ex,Draconic Buster,{F}{F},2,260,flat,260,130.0
+382,Mudbray,Running Charge,{F}●,2,40,multiply,80,40.0
+383,Mudsdale,Heavy Impact,{F}{F}●,3,130,flat,130,43.333333333333336
+384,Arven's Toedscool,Slight Intrusion,●,1,30,flat,30,30.0
+385,Arven's Toedscruel,Pull,●,1,0,none,0,0.0
+385,Arven's Toedscruel,Reckless Charge,●●●,3,120,flat,120,40.0
+386,Cornerstone Mask Ogerpon,Rock Kagura,●,1,0,none,0,0.0
+386,Cornerstone Mask Ogerpon,Mountain Ramming,{F}{F}●,3,100,flat,100,33.333333333333336
+387,Cynthia's Spiritomb,Raging Curse,●,1,10,multiply,20,20.0
+388,Arven's Maschiff,Stampede,●,1,10,flat,10,10.0
+388,Arven's Maschiff,Confront,●●●,3,50,flat,50,16.666666666666668
+389,Arven's Mabosstiff ex,Vigorous Tackle,●,1,30,flat,30,30.0
+389,Arven's Mabosstiff ex,Boss Headbutt,●●●,3,210,flat,210,70.0
+390,Tauros,Horn Attack,●,1,30,flat,30,30.0
+390,Tauros,Clean Hit,●●,2,50,flat,50,25.0
+391,Arven's Skwovet,Gnaw Through,●,1,10,flat,10,10.0
+392,Arven's Greedent,Rolling Tackle,●●,2,50,flat,50,25.0
+393,Pineco,Hang Down,●,1,10,flat,10,10.0
+394,Shroomish,Rolling Tackle,●●,2,30,flat,30,15.0
+395,Breloom,Damage Rush,●●,2,30,flat,30,15.0
+395,Breloom,Mega Drain,{G}●●,3,90,flat,90,30.0
+396,Mow Rotom,Trimming Mower,{G},1,20,flat,20,20.0
+396,Mow Rotom,Gadget Show,●●,2,30,multiply,60,30.0
+397,Fomantis,Cut Up,{G},1,20,flat,20,20.0
+398,Lurantis,Razor Leaf,●,1,30,flat,30,30.0
+398,Lurantis,Petal Blade Dance,{G},1,130,flat,130,130.0
+399,Team Rocket's Blipbug,Searching Eyes,●,1,0,none,0,0.0
+400,Team Rocket's Tarountula,Take Down,{G},1,30,flat,30,30.0
+401,Team Rocket's Spidops,Rocket Rush,{G}●,2,30,multiply,60,30.0
+402,Smoliv,Ram,●,1,10,flat,10,10.0
+403,Dolliv,Nutrients,{G},1,0,none,0,0.0
+403,Dolliv,Tackle,●●,2,40,flat,40,20.0
+404,Arboliva ex,Oil Salvo,{G},1,0,none,0,0.0
+404,Arboliva ex,Aroma Shot,●●●,3,160,flat,160,53.333333333333336
+405,Growlithe,Live Coal,{R},1,10,flat,10,10.0
+405,Growlithe,Dig Claws,●●,2,20,flat,20,10.0
+406,Arcanine,Flare,●●,2,50,flat,50,25.0
+406,Arcanine,Punishing Fang,{R}●●,3,100,flat,100,33.333333333333336
+407,Team Rocket's Moltres ex,Flame Screen,{R}●●,3,110,flat,110,36.666666666666664
+407,Team Rocket's Moltres ex,Evil Incineration,{R}●●●,4,0,none,0,0.0
+408,Team Rocket's Houndour,Steady Firebreathing,{R},1,20,flat,20,20.0
+409,Team Rocket's Houndoom,Cruel Coal,{R},1,0,none,0,0.0
+409,Team Rocket's Houndoom,Scorching Fire,{R}●,2,120,flat,120,60.0
+410,Torchic,Collect,●,1,0,none,0,0.0
+410,Torchic,Combustion,{R},1,10,flat,10,10.0
+411,Combusken,Combustion,●,1,20,flat,20,20.0
+411,Combusken,Double Kick,{R}●,2,40,multiply,80,40.0
+412,Blaziken,Heat Blast,●●,2,70,flat,70,35.0
+412,Blaziken,Inferno Kick Flurry,{R}{R}●,3,120,flat,120,40.0
+413,Heat Rotom,Singe,{R},1,0,none,0,0.0
+413,Heat Rotom,Gadget Show,●●,2,30,multiply,60,30.0
+414,Team Rocket's Articuno,Dark Frost,{W}●●,3,60,flat,60,20.0
+415,Clamperl,Shell Press,{W},1,10,flat,10,10.0
+416,Huntail,Wave Splash,{W}●●,3,80,flat,80,26.666666666666668
+417,Gorebyss,Crescendo Wave,{W},1,30,multiply,60,60.0
+418,Snover,Light Punch,●●,2,20,flat,20,10.0
+418,Snover,Icicle,{W}●●,3,50,flat,50,16.666666666666668
+419,Abomasnow,Lunge Out,●●●,3,90,flat,90,30.0
+419,Abomasnow,Frozen Wood,{W}{W}{W}●,4,120,flat,120,30.0
+420,Wash Rotom,Manual Wash,{W},1,20,flat,20,20.0
+420,Wash Rotom,Gadget Show,●●,2,30,multiply,60,30.0
+421,Arrokuda,Reckless Charge,{W},1,30,flat,30,30.0
+422,Barraskewda,Sharp Fin,{W},1,40,flat,40,40.0
+422,Barraskewda,Dive,{W}{W},2,60,flat,60,30.0
+423,Cetoddle,Gentle Slap,{W}●,2,30,flat,30,15.0
+423,Cetoddle,Frost Smash,{W}{W}{W}●,4,80,flat,80,20.0
+424,Cetitan ex,Crushing Press,{W}{W}{W}●,4,140,flat,140,35.0
+425,Team Rocket's Zapdos,Jamming Wing,●●,2,30,flat,30,15.0
+425,Team Rocket's Zapdos,Wicked Thunder,{L}●●,3,60,flat,60,20.0
+426,Team Rocket's Mareep,Procurement,●,1,0,none,0,0.0
+426,Team Rocket's Mareep,Tiny Bolt,{L},1,10,flat,10,10.0
+427,Team Rocket's Flaaffy,Thunder Shock,{L}●,2,50,flat,50,25.0
+428,Team Rocket's Ampharos,Head Bolt,{L}●●,3,140,flat,140,46.666666666666664
+429,Team Rocket's Drowzee,Hypnotic Ray,{P},1,10,flat,10,10.0
+430,Team Rocket's Hypno,Psyshot,{P},1,40,flat,40,40.0
+430,Team Rocket's Hypno,Bench Manipulation,{P}{P}{P},3,80,multiply,160,53.333333333333336
+431,Team Rocket's Mewtwo ex,Erasure Ball,{P}{P}●,3,160,flat,160,53.333333333333336
+432,Team Rocket's Wobbuffet,Rocket Mirror,{P}●,2,0,none,0,0.0
+432,Team Rocket's Wobbuffet,Headbutt Bounce,{P}●●,3,70,flat,70,23.333333333333332
+433,Team Rocket's Chingling,Chiming Commotion,No cost,0,0,none,0,0.0
+434,Team Rocket's Mimikyu,Gemstone Mimicry,{P}●,2,0,none,0,0.0
+435,Team Rocket's Dottler,Disruptive Radar,●,1,0,none,0,0.0
+435,Team Rocket's Dottler,Super Psy Bolt,{P}●,2,30,flat,30,15.0
+436,Team Rocket's Orbeetle,Psychic,{P}●●,3,40,flat,40,13.333333333333334
+437,Mankey,Wild Kick,{F},1,30,flat,30,30.0
+438,Primeape,Drag Off,{F},1,0,none,0,0.0
+439,Annihilape,Impact Blow,{F}{F},2,160,flat,160,80.0
+440,Team Rocket's Larvitar,Mountain Munch,●,1,10,flat,10,10.0
+441,Team Rocket's Pupitar,Explosive Ascension,●,1,30,flat,30,30.0
+442,Team Rocket's Tyranitar,Demolition Tackle,{F}●●●,4,180,flat,180,45.0
+443,Nosepass,Headbutt,{F},1,20,flat,20,20.0
+443,Nosepass,Rock Throw,●●●,3,40,flat,40,13.333333333333334
+444,Probopass,Power Gem,{F},1,40,flat,40,40.0
+444,Probopass,Mountain Drop,●●●,3,70,flat,70,23.333333333333332
+445,Meditite,Steady Punch,{F},1,10,flat,10,10.0
+446,Medicham,Harmonious Spirit Palm,{F},1,50,flat,50,50.0
+447,Regirock ex,Regi Charge,●,1,0,none,0,0.0
+447,Regirock ex,Giant Rock,{F}●●●,4,140,flat,140,35.0
+448,Team Rocket's Ekans,Drag Down,●,1,0,none,0,0.0
+448,Team Rocket's Ekans,Gnaw,{D},1,10,flat,10,10.0
+449,Team Rocket's Arbok,Spinning Tail,{D}{D}{D},3,0,none,0,0.0
+450,Team Rocket's Nidoran♀,Surprise Attack,{D},1,30,flat,30,30.0
+451,Team Rocket's Nidorina,Dark Awakening,{D},1,0,none,0,0.0
+451,Team Rocket's Nidorina,Scratch,{D}{D},2,50,flat,50,25.0
+452,Team Rocket's Nidoqueen,Love Impact,{D},1,60,flat,60,60.0
+452,Team Rocket's Nidoqueen,Mega Kick,{D}{D},2,130,flat,130,65.0
+453,Team Rocket's Nidoran♂,Pierce,{D},1,10,flat,10,10.0
+453,Team Rocket's Nidoran♂,Hammer In,{D}●,2,30,flat,30,15.0
+454,Team Rocket's Nidorino,Hammer In,{D}●,2,30,flat,30,15.0
+454,Team Rocket's Nidorino,Horn Rend,{D}{D}●,3,60,flat,60,20.0
+455,Team Rocket's Nidoking ex,Tainted Horn,{D}{D}●,3,100,flat,100,33.333333333333336
+455,Team Rocket's Nidoking ex,Kingly Impact,{D}{D}{D}●,4,240,flat,240,60.0
+456,Team Rocket's Zubat,Poison Spray,{D},1,0,none,0,0.0
+457,Team Rocket's Golbat,Confuse Ray,{D},1,30,flat,30,30.0
+458,Team Rocket's Crobat ex,Assassin’s Return,{D}{D},2,120,flat,120,60.0
+459,Team Rocket's Grimer,Corrosive Sludge,{D}●,2,0,none,0,0.0
+460,Team Rocket's Muk,Gooped Up,{D}●,2,40,flat,40,20.0
+460,Team Rocket's Muk,Hazardous Venom,{D}{D}●,3,100,multiply,200,66.66666666666667
+461,Team Rocket's Koffing,Leaking Gas,{D}●,2,30,flat,30,15.0
+462,Team Rocket's Weezing,Explode Together Now,{D}●,2,40,multiply,80,40.0
+463,Team Rocket's Murkrow,Deceit,●,1,0,none,0,0.0
+463,Team Rocket's Murkrow,Torment,{D}●,2,30,flat,30,15.0
+464,Team Rocket's Sneasel,Scratch,{D},1,20,flat,20,20.0
+464,Team Rocket's Sneasel,Strike the Sleeper,{D}{D},2,0,none,0,0.0
+465,Forretress,Iron Shake-Up,●,1,20,flat,20,20.0
+465,Forretress,Hurricane of Needles,{M}●●●,4,80,multiply,160,40.0
+466,Skarmory,Roost,●,1,0,none,0,0.0
+466,Skarmory,Metal Claw,{M}●,2,60,flat,60,30.0
+467,Zamazenta,Strong Bash,{M}{M}●,3,70,flat,70,23.333333333333332
+468,Team Rocket's Rattata,Dangerous Incisors,●,1,10,flat,10,10.0
+469,Team Rocket's Raticate,Reckless Abandon,●,1,90,flat,90,90.0
+470,Team Rocket's Meowth,Paw-cket Pilfer,●,1,0,none,0,0.0
+470,Team Rocket's Meowth,Fury Swipes,●●,2,20,multiply,40,20.0
+471,Team Rocket's Persian ex,Haughty Order,●●,2,0,none,0,0.0
+471,Team Rocket's Persian ex,Cruel Slash,●●●,3,140,flat,140,46.666666666666664
+472,Kangaskhan,Gentle Slap,●●,2,50,flat,50,25.0
+472,Kangaskhan,Dizzy Punch,●●●,3,90,multiply,180,60.0
+473,Team Rocket's Porygon,Hacking,●,1,0,none,0,0.0
+474,Team Rocket's Porygon2,R Command,●●●,3,20,multiply,40,13.333333333333334
+475,Team Rocket's Porygon-Z,R Command,●●,2,20,multiply,40,20.0
+476,Taillow,Wing Attack,●,1,20,flat,20,20.0
+477,Swellow,Add On,●,1,0,none,0,0.0
+477,Swellow,Speed Wing,●●,2,70,flat,70,35.0
+478,Squawkabilly,Push Down,●,1,20,flat,20,20.0
+479,Snivy,Tackle,{G},1,10,flat,10,10.0
+479,Snivy,Vine Whip,{G}{G},2,30,flat,30,15.0
+480,Servine,Wrap,{G},1,20,flat,20,20.0
+480,Servine,Vine Whip,{G}●●,3,60,flat,60,20.0
+481,Serperior ex,Command the Grass,{G}●●●,4,150,flat,150,37.5
+482,Pansage,Collect,●,1,0,none,0,0.0
+482,Pansage,Scratch,●●,2,30,flat,30,15.0
+483,Simisage,Gentle Slap,●●,2,70,flat,70,35.0
+484,Petilil,Hide,●,1,0,none,0,0.0
+484,Petilil,Leafage,{G},1,10,flat,10,10.0
+485,Lilligant,Bemusing Aroma,{G},1,30,flat,30,30.0
+485,Lilligant,Cut,{G}●●,3,70,flat,70,23.333333333333332
+486,Maractus,Lively Needles,{G},1,20,flat,20,20.0
+486,Maractus,Pierce,{G}●,2,50,flat,50,25.0
+487,Karrablast,Horn Attack,●,1,10,flat,10,10.0
+488,Foongus,Toxic Spore,●,1,0,none,0,0.0
+489,Amoonguss,Dangerous Reaction,●,1,30,flat,30,30.0
+489,Amoonguss,Seed Bomb,{G}●,2,60,flat,60,30.0
+490,Victini,V-Force,{R}{R},2,120,flat,120,60.0
+491,Darumaka,Will-O-Wisp,{R}●,2,30,flat,30,15.0
+492,Darmanitan,Searing Flame,{R}●,2,50,flat,50,25.0
+492,Darmanitan,Smashing Headbutt,{R}●●●,4,180,flat,180,45.0
+493,Litwick,Brighten and Burn,{R},1,0,none,0,0.0
+494,Lampent,Fire Blast,{R},1,50,flat,50,50.0
+495,Chandelure,Incendiary Pillar,{R},1,50,flat,50,50.0
+495,Chandelure,Burn It All Up,{R}{R},2,180,flat,180,90.0
+496,Larvesta,Peck Off,●,1,10,flat,10,10.0
+497,Volcarona,Fire Wing,{R}●●,3,70,flat,70,23.333333333333332
+498,Panpour,Collect,●,1,0,none,0,0.0
+498,Panpour,Scratch,●●,2,30,flat,30,15.0
+499,Simipour,Gentle Slap,●●,2,70,flat,70,35.0
+500,Tympole,Round,●●,2,20,multiply,40,20.0
+501,Palpitoad,Round,●●,2,40,multiply,80,40.0
+501,Palpitoad,Wave Splash,{W}●●,3,60,flat,60,20.0
+502,Seismitoad,Round,●●●,3,70,multiply,140,46.666666666666664
+502,Seismitoad,Hyper Voice,{W}●●●,4,160,flat,160,40.0
+503,Tirtouga,Ancient Seaweed,{W},1,30,multiply,60,60.0
+503,Tirtouga,Surf,{W}●●,3,80,flat,80,26.666666666666668
+504,Carracosta,Big Bite,{W}●●,3,150,flat,150,50.0
+505,Alomomola,Waterfall,{W}●●,3,70,flat,70,23.333333333333332
+506,Cubchoo,Snotted Up,{W},1,10,flat,10,10.0
+507,Beartic,Continuous Headbutt,●,1,50,multiply,100,100.0
+507,Beartic,Sheer Cold,{W}{W}{W}●,4,150,flat,150,37.5
+508,Cryogonal,Drag Off,{W},1,0,none,0,0.0
+508,Cryogonal,Icicle,{W},1,30,flat,30,30.0
+509,Kyurem ex,Slash,●●,2,50,flat,50,25.0
+509,Kyurem ex,Blizzard Burst,{W}{W}●,3,130,flat,130,43.333333333333336
+510,Emolga,Call for Family,●,1,0,none,0,0.0
+510,Emolga,Static Shock,{L},1,20,flat,20,20.0
+511,Tynamo,Hold Still,●,1,0,none,0,0.0
+512,Eelektrik,Electric Ball,{L}{L}●,3,50,flat,50,16.666666666666668
+513,Eelektross,Thunder Fang,{L},1,60,flat,60,60.0
+513,Eelektross,Buzz Flip,{L}{L}{L}●,4,100,multiply,200,50.0
+514,Thundurus,Charge,●,1,0,none,0,0.0
+514,Thundurus,Disaster Volt,{L}●●,3,110,flat,110,36.666666666666664
+515,Zekrom ex,Slash,●●,2,50,flat,50,25.0
+515,Zekrom ex,Voltage Burst,{L}{L}●,3,130,flat,130,43.333333333333336
+516,Munna,Rest,●,1,0,none,0,0.0
+516,Munna,Mumble,{P},1,10,flat,10,10.0
+517,Musharna,Dream Calling,●,1,0,none,0,0.0
+517,Musharna,Sleep Pulse,{P},1,50,flat,50,50.0
+518,Solosis,Rollout,●,1,10,flat,10,10.0
+519,Duosion,Cellular Evolution,●,1,0,none,0,0.0
+519,Duosion,Spray Fluid,●,1,30,flat,30,30.0
+520,Reuniclus,Cellular Ascension,●,1,0,none,0,0.0
+520,Reuniclus,Evo-Lariat,●,1,40,flat,40,40.0
+521,Elgyem,Slight Shift,{P},1,0,none,0,0.0
+521,Elgyem,Beam,●●●,3,40,flat,40,13.333333333333334
+522,Beheeyem,Calm Mind,{P},1,0,none,0,0.0
+522,Beheeyem,Psychic,●●●,3,80,flat,80,26.666666666666668
+523,Golett,Best Punch,●●,2,60,flat,60,30.0
+524,Golurk,Double Smash,●●●,3,80,multiply,160,53.333333333333336
+524,Golurk,Golurk Hammer,{P}{P}●●●,5,200,flat,200,40.0
+525,Meloetta ex,Echoed Voice,{P},1,30,flat,30,30.0
+526,Drilbur,Mud-Slap,{F},1,10,flat,10,10.0
+526,Drilbur,Corkscrew Punch,{F}{F},2,30,flat,30,15.0
+527,Excadrill ex,Piercing Drill,{F}{F},2,60,flat,60,30.0
+527,Excadrill ex,Rock Tumble,{F}{F}{F},3,200,flat,200,66.66666666666667
+528,Timburr,Low Kick,{F},1,10,flat,10,10.0
+528,Timburr,Strength,{F}●●,3,50,flat,50,16.666666666666668
+529,Gurdurr,Low Kick,{F},1,30,flat,30,30.0
+529,Gurdurr,Hammer Arm,{F}●●,3,60,flat,60,20.0
+530,Conkeldurr,Swing Around,{F}●●●,4,100,flat,100,25.0
+531,Throh,Shoulder Throw,{F}●,2,0,minus,0,0.0
+532,Dwebble,Flail,●,1,10,multiply,20,20.0
+532,Dwebble,Dig Claws,●●,2,20,flat,20,10.0
+533,Crustle,Stone Edge,{F}●●,3,80,flat,80,26.666666666666668
+534,Landorus,Abundant Harvest,●,1,0,none,0,0.0
+534,Landorus,Earthquake,{F}●●,3,110,flat,110,36.666666666666664
+535,Venipede,Poison Spray,●,1,0,none,0,0.0
+536,Whirlipede,Venoshock,●,1,30,flat,30,30.0
+537,Scolipede,Venoshock,{D}●,2,90,flat,90,45.0
+538,Sandile,Tighten Up,{D},1,10,flat,10,10.0
+539,Krokorok,Tighten Up,{D}●,2,40,flat,40,20.0
+540,Krookodile,Tighten Up,{D}●,2,60,flat,60,30.0
+540,Krookodile,Cursed Slug,{D}{D}●,3,120,flat,120,40.0
+541,Vullaby,Playful Kick,●,1,10,flat,10,10.0
+542,Mandibuzz,Cutting Wind,●●●,3,90,flat,90,30.0
+543,Escavalier,Wild Lances,{M},1,90,flat,90,90.0
+544,Pawniard,Corner,{M},1,10,flat,10,10.0
+545,Bisharp,Cut Up,{M},1,40,flat,40,40.0
+545,Bisharp,Finishing Blow,{M}●,2,60,flat,60,30.0
+546,Cobalion,Righteous Edge,{M},1,20,flat,20,20.0
+546,Cobalion,Metal Arms,{M}{M}●,3,80,flat,80,26.666666666666668
+547,Genesect ex,Protect Charge,{M}{M}●,3,150,flat,150,50.0
+548,Axew,Gather Strength,●,1,0,none,0,0.0
+549,Fraxure,Bite,●,1,30,flat,30,30.0
+549,Fraxure,Boundless Power,{F}{M},2,90,flat,90,45.0
+550,Haxorus,Cross-Cut,●●,2,80,flat,80,40.0
+550,Haxorus,Axe Blast,{F}{M}●,3,0,none,0,0.0
+551,Pidove,Scout,●,1,0,none,0,0.0
+551,Pidove,Stampede,●,1,10,flat,10,10.0
+552,Tranquill,Fly,●,1,40,flat,40,40.0
+553,Unfezant,Add On,●,1,0,none,0,0.0
+553,Unfezant,Swift Flight,●●,2,120,flat,120,60.0
+554,Audino,Return,●,1,30,flat,30,30.0
+555,Minccino,Tail Slap,●,1,20,multiply,40,40.0
+556,Cinccino,Do the Wave,●,1,20,flat,20,20.0
+557,Sewaddle,Bug Bite,{G},1,20,flat,20,20.0
+558,Swadloon,Bug Buzz,{G}●,2,40,flat,40,20.0
+559,Leavanny,Healing Wrapping,●,1,0,none,0,0.0
+559,Leavanny,X-Scissor,{G}●,2,90,flat,90,45.0
+560,Cottonee,Absorb,{G},1,10,flat,10,10.0
+561,Whimsicott ex,Energy Gift,{G},1,0,none,0,0.0
+561,Whimsicott ex,Wondrous Cotton,{G},1,50,multiply,100,100.0
+562,Deerling,Rear Kick,●●,2,30,flat,30,15.0
+563,Sawsbuck,Push Down,●●,2,50,flat,50,25.0
+563,Sawsbuck,Solar Beam,{G}●●,3,100,flat,100,33.333333333333336
+564,Shelmet,Headbutt Bounce,●,1,10,flat,10,10.0
+565,Accelgor,Acid Spray,{G},1,50,flat,50,50.0
+566,Virizion,Giga Drain,{G},1,30,flat,30,30.0
+566,Virizion,Emerald Blade,{G}{G}●,3,130,flat,130,43.333333333333336
+567,Tepig,Tackle,{R},1,10,flat,10,10.0
+567,Tepig,Rollout,{R}{R},2,30,flat,30,15.0
+568,Pignite,Combustion,{R},1,30,flat,30,30.0
+568,Pignite,Heat Crash,{R}{R}●,3,80,flat,80,26.666666666666668
+569,Emboar,Heat Crash,{R}{R}{R}●,4,120,flat,120,30.0
+570,Pansear,Collect,●,1,0,none,0,0.0
+570,Pansear,Scratch,●●,2,30,flat,30,15.0
+571,Simisear,Gentle Slap,●●,2,70,flat,70,35.0
+572,Heatmor,Licking Catch,{R},1,0,none,0,0.0
+572,Heatmor,Fire Claws,{R}{R},2,60,flat,60,30.0
+573,Reshiram ex,Slash,●●,2,50,flat,50,25.0
+573,Reshiram ex,Blazing Burst,{R}{R}●,3,130,flat,130,43.333333333333336
+574,Oshawott,Tackle,{W},1,10,flat,10,10.0
+574,Oshawott,Water Gun,{W}{W},2,30,flat,30,15.0
+575,Dewott,Energized Shell,{W},1,30,multiply,60,60.0
+576,Samurott,Energized Slash,{W},1,30,flat,30,30.0
+577,Basculin,Bite,●,1,10,flat,10,10.0
+577,Basculin,Bared Fangs,{W},1,50,flat,50,50.0
+578,Ducklett,Firefighting,●,1,0,none,0,0.0
+578,Ducklett,Wing Attack,●●,2,20,flat,20,10.0
+579,Swanna,Flap,●,1,30,flat,30,30.0
+579,Swanna,Air Slash,●●●,3,120,flat,120,40.0
+580,Vanillite,Beat,●,1,10,flat,10,10.0
+580,Vanillite,Ice Edge,{W}●,2,20,flat,20,10.0
+581,Vanillish,Ram,●●,2,30,flat,30,15.0
+581,Vanillish,Ice Beam,{W}●●,3,50,flat,50,16.666666666666668
+582,Vanilluxe,Ram,●●,2,60,flat,60,30.0
+582,Vanilluxe,Double Freeze,{W}●●,3,90,multiply,180,60.0
+583,Keldeo ex,Gale Thrust,{W}●,2,30,flat,30,15.0
+583,Keldeo ex,Sonic Edge,{W}●●,3,120,flat,120,40.0
+584,Blitzle,Smash Kick,●,1,10,flat,10,10.0
+584,Blitzle,Zap Kick,{L}●,2,30,flat,30,15.0
+585,Zebstrika,Smash Kick,●,1,30,flat,30,30.0
+585,Zebstrika,Electrobullet,{L}{L}●,3,100,flat,100,33.333333333333336
+586,Joltik,Surprise Attack,{L},1,30,flat,30,30.0
+587,Galvantula,Discharge,{L},1,50,multiply,100,100.0
+588,Stunfisk,Muddy Bolt,●,1,20,flat,20,20.0
+588,Stunfisk,Flop,{L}●,2,50,flat,50,25.0
+589,Woobat,Heart Stamp,●,1,10,flat,10,10.0
+590,Swoobat,Happy Return,●,1,0,none,0,0.0
+590,Swoobat,Gust,●●,2,50,flat,50,25.0
+591,Sigilyph,Reflect,●,1,0,none,0,0.0
+591,Sigilyph,Telekinesis,{P}●●,3,0,none,0,0.0
+592,Yamask,Focused Wish,{P}●,2,20,flat,20,10.0
+593,Cofagrigus,Extended Damagriiigus,{P}●,2,0,none,0,0.0
+593,Cofagrigus,Perplex,{P}●●,3,60,flat,60,20.0
+594,Gothita,Super Psy Bolt,{P},1,20,flat,20,20.0
+595,Gothorita,Fortunate Eye,{P},1,0,none,0,0.0
+595,Gothorita,Psyshot,{P}●,2,40,flat,40,20.0
+596,Gothitelle,Synchro Shot,{P}●,2,90,flat,90,45.0
+597,Frillish,Oceanic Gloom,{P},1,20,flat,20,20.0
+598,Jellicent ex,Power Press,{P}●,2,80,flat,80,40.0
+599,Roggenrola,Harden,{F},1,0,none,0,0.0
+599,Roggenrola,Rolling Rocks,{F}{F},2,30,flat,30,15.0
+600,Boldore,Smack Down,{F},1,30,flat,30,30.0
+600,Boldore,Power Gem,{F}{F}{F},3,90,flat,90,30.0
+601,Gigalith,Vengeful Cannon,{F},1,20,multiply,40,40.0
+601,Gigalith,Heavy Impact,{F}{F}{F},3,160,flat,160,53.333333333333336
+602,Sawk,Elbow Strike,{F},1,30,flat,30,30.0
+602,Sawk,Rising Chop,{F},1,90,flat,90,90.0
+603,Archen,Acrobatics,{F}●,2,30,flat,30,15.0
+604,Archeops,Rock Throw,{F}●,2,100,flat,100,50.0
+605,Mienfoo,Kick,{F},1,20,flat,20,20.0
+606,Mienshao,Low Sweep,{F},1,40,flat,40,40.0
+606,Mienshao,Smash Uppercut,{F}{F},2,80,flat,80,40.0
+607,Terrakion,Retaliate,{F}●,2,50,flat,50,25.0
+607,Terrakion,Land Crush,{F}{F}●,3,100,flat,100,33.333333333333336
+608,Purrloin,Invite Evil,{D},1,0,none,0,0.0
+609,Liepard,Knock Off,{D},1,50,flat,50,50.0
+610,Scraggy,Headbutt,{D},1,10,flat,10,10.0
+610,Scraggy,Invade,{D}{D},2,30,flat,30,15.0
+611,Scrafty,Ruffians Attack,{D}{D},2,60,multiply,120,60.0
+612,Trubbish,Drool,{D},1,10,flat,10,10.0
+612,Trubbish,Sludge Bomb,{D}●,2,20,flat,20,10.0
+613,Garbodor,Suffocating Gas,{D},1,40,flat,40,40.0
+613,Garbodor,Gunk Shot,{D}{D}●,3,120,flat,120,40.0
+614,Zorua,Take Down,{D},1,30,flat,30,30.0
+615,Zoroark,Mind Jack,{D},1,30,multiply,60,60.0
+615,Zoroark,Foul Play,●●●,3,0,none,0,0.0
+616,Deino,Body Slam,●●,2,20,flat,20,10.0
+616,Deino,Darkness Fang,{D}●●,3,50,flat,50,16.666666666666668
+617,Zweilous,Double Hit,●●,2,40,multiply,80,40.0
+617,Zweilous,Pitch-Black Fangs,{D}{D}●●,4,100,flat,100,25.0
+618,Hydreigon ex,Dark Bite,{D}{D}{D}●●,5,200,flat,200,40.0
+619,Ferroseed,Zzzt,{M},1,10,flat,10,10.0
+619,Ferroseed,Metal Claw,{M}●●,3,40,flat,40,13.333333333333334
+620,Ferrothorn,Power Whip,{M},1,0,none,0,0.0
+620,Ferrothorn,Metal Claw,{M}●●●,4,130,flat,130,32.5
+621,Klink,Hard Gears,{M},1,10,flat,10,10.0
+622,Klang,Hard Gears,{M}●,2,50,flat,50,25.0
+623,Klinklang,Hammer In,{M}●●,3,120,flat,120,40.0
+624,Durant,Bite Together,●,1,20,flat,20,20.0
+624,Durant,Vise Grip,{M}●,2,50,flat,50,25.0
+625,Druddigon,Shred,●,1,40,flat,40,40.0
+625,Druddigon,Ambush,{R}{W}●,3,90,flat,90,30.0
+626,Patrat,Procurement,●,1,0,none,0,0.0
+626,Patrat,Gnaw,●,1,10,flat,10,10.0
+627,Watchog,Focus Energy,●,1,0,none,0,0.0
+627,Watchog,Hyper Fang,●,1,80,flat,80,80.0
+628,Lillipup,Play Rough,●,1,10,flat,10,10.0
+629,Herdier,Roar,●,1,0,none,0,0.0
+629,Herdier,Lunge Out,●●●,3,70,flat,70,23.333333333333332
+630,Stoutland,Odor Sleuth,●●,2,0,none,0,0.0
+630,Stoutland,Special Fang,●●●●,4,100,flat,100,25.0
+631,Bouffalant ex,Gold Breaker,●●●,3,100,flat,100,33.333333333333336
+632,Rufflet,Peck,●,1,10,flat,10,10.0
+632,Rufflet,Glide,●●,2,20,flat,20,10.0
+633,Braviary,Aerial Ace,●,1,40,flat,40,40.0
+633,Braviary,Speed Wing,●●●●,4,130,flat,130,32.5
+634,Tornadus,Wrapped in Wind,●,1,0,none,0,0.0
+634,Tornadus,Hurricane,●●●,3,100,flat,100,33.333333333333336
+635,Steven's Baltoy,Summoning Sign,●,1,0,none,0,0.0
+635,Steven's Baltoy,Psychic Sphere,{P},1,20,flat,20,20.0
+636,Steven's Claydol,Eerie Light,{P},1,20,flat,20,20.0
+636,Steven's Claydol,Clay Blast,{P}{P}●,3,220,flat,220,73.33333333333333
+637,Steven's Carbink,Magical Shot,{P}●●,3,80,flat,80,26.666666666666668
+638,Steven's Skarmory,Razor Wing,●●,2,30,flat,30,15.0
+638,Steven's Skarmory,Sonic Double,{M}{M}●,3,0,none,0,0.0
+639,Steven's Beldum,Ram,{M}●,2,30,flat,30,15.0
+640,Steven's Metang,Metal Slash,{M}●,2,70,flat,70,35.0
+641,Steven's Metagross ex,Metal Stomp,{M}●●,3,200,flat,200,66.66666666666667
+642,Marnie's Purrloin,Pointy Nails,{D},1,20,flat,20,20.0
+643,Marnie's Liepard,Pointy Claws,{D}{D},2,70,flat,70,35.0
+644,Marnie's Scraggy,Crunch,{D}{D}●,3,50,flat,50,16.666666666666668
+645,Marnie's Scrafty,Rear Kick,{D},1,40,flat,40,40.0
+645,Marnie's Scrafty,Wild Tackle,{D}{D}●,3,160,flat,160,53.333333333333336
+646,Marnie's Impidimp,Filch,●,1,0,none,0,0.0
+646,Marnie's Impidimp,Corkscrew Punch,{D},1,10,flat,10,10.0
+647,Marnie's Morgrem,Corkscrew Punch,{D}{D},2,60,flat,60,30.0
+648,Marnie's Grimmsnarl ex,Shadow Bullet,{D}{D},2,180,flat,180,90.0
+649,Marnie's Morpeko,Spiky Wheel,●●●,3,20,flat,20,6.666666666666667
+650,Bulbasaur,Bind Down,{G},1,10,flat,10,10.0
+651,Ivysaur,Razor Leaf,{G}{G},2,60,flat,60,30.0
+652,Mega Venusaur ex,Jungle Dump,{G}{G}{G}{G},4,240,flat,240,60.0
+653,Exeggcute,Jam-Packed,●,1,0,none,0,0.0
+654,Exeggutor,Guard Press,{G},1,30,flat,30,30.0
+654,Exeggutor,Stomping Wood,●●●,3,60,flat,60,20.0
+655,Celebi,Traverse Time,{G},1,0,none,0,0.0
+655,Celebi,Solar Cutter,{G},1,30,flat,30,30.0
+656,Seedot,Nap,●,1,0,none,0,0.0
+656,Seedot,Seed Bomb,{G}●,2,20,flat,20,10.0
+657,Nuzleaf,Pound,{G},1,30,flat,30,30.0
+657,Nuzleaf,Low Kick,{G}●,2,50,flat,50,25.0
+658,Shiftry,Reversing Gust,{G},1,0,none,0,0.0
+658,Shiftry,Perplex,{G}●,2,100,flat,100,50.0
+659,Vulpix,Stampede,●,1,10,flat,10,10.0
+659,Vulpix,Combustion,{R}●,2,20,flat,20,10.0
+660,Ninetales,Supernatural Shapeshifter,●,1,0,none,0,0.0
+660,Ninetales,Combustion,{R}●,2,60,flat,60,30.0
+661,Numel,Call for Family,{R},1,0,none,0,0.0
+661,Numel,Flare,{R}●●,3,30,flat,30,10.0
+662,Mega Camerupt ex,Roasting Heat,{R},1,80,flat,80,80.0
+662,Mega Camerupt ex,Volcanic Meteor,{R}●●●,4,280,flat,280,70.0
+663,Volcanion,Singe,{R},1,0,none,0,0.0
+663,Volcanion,Backfire,{R}{R}●,3,130,flat,130,43.333333333333336
+664,Scorbunny,Wild Kick,●,1,30,flat,30,30.0
+665,Raboot,Jumping Kick,●,1,0,none,0,0.0
+666,Cinderace,Turbo Flare,●,1,50,flat,50,50.0
+667,Corphish,Vise Grip,●,1,10,flat,10,10.0
+667,Corphish,Take Down,●●,2,30,flat,30,15.0
+668,Gimmighoul,Slap,●,1,10,flat,10,10.0
+669,Sandshrew,Dig Claws,●,1,10,flat,10,10.0
+669,Sandshrew,Mud-Slap,{F}●,2,20,flat,20,10.0
+670,Sandslash,Sand Attack,●●,2,50,flat,50,25.0
+670,Sandslash,Mud Shot,{F}●●,3,100,flat,100,33.333333333333336
+671,Onix,Bind,●●,2,30,flat,30,15.0
+671,Onix,Strength,●●●●,4,100,flat,100,25.0
+672,Tyrogue,Pow-Pow Punching,No cost,0,10,flat,10,10.0
+673,Makuhita,Corkscrew Punch,{F},1,10,flat,10,10.0
+673,Makuhita,Confront,{F}{F},2,30,flat,30,15.0
+674,Hariyama,Wild Press,{F}{F}{F},3,210,flat,210,70.0
+675,Lunatone,Power Gem,{F}{F},2,50,flat,50,25.0
+676,Solrock,Cosmic Beam,{F},1,70,flat,70,70.0
+677,Riolu,Accelerating Stab,{F},1,30,flat,30,30.0
+678,Mega Lucario ex,Aura Jab,{F},1,130,flat,130,130.0
+678,Mega Lucario ex,Mega Brave,{F}{F},2,270,flat,270,135.0
+679,Croagunk,Smack,{F},1,20,flat,20,20.0
+680,Toxicroak,Reckless Charge,{F},1,70,flat,70,70.0
+681,Marshadow,Shadowy Side Kick,{F}{F},2,60,flat,60,30.0
+682,Stonjourner,Stony Kick,{F},1,20,flat,20,20.0
+682,Stonjourner,Boundless Power,{F}{F}●,3,140,flat,140,46.666666666666664
+683,Nacli,Ram,●,1,10,flat,10,10.0
+684,Naclstack,Rock Hurl,{F}●,2,50,flat,50,25.0
+685,Garganacl,Hammer In,{F}{F}●,3,130,flat,130,43.333333333333336
+686,Crawdaunt,Vise Grip,●,1,30,flat,30,30.0
+686,Crawdaunt,Cutting Riposte,{D}{D}●,3,130,flat,130,43.333333333333336
+687,Mega Absol ex,Terminal Period,{D}●,2,0,none,0,0.0
+687,Mega Absol ex,Claw of Darkness,{D}{D}●,3,200,flat,200,66.66666666666667
+688,Spiritomb,Mountain Breaker,{D},1,10,flat,10,10.0
+689,Yveltal,Clutch,{D},1,20,flat,20,20.0
+689,Yveltal,Dark Feather,{D}{D}●,3,110,flat,110,36.666666666666664
+690,Nickit,Darkness Fang,{D},1,20,flat,20,20.0
+691,Thievul,Greedy Hunt,●,1,20,flat,20,20.0
+691,Thievul,Pitch-Black Fangs,{D}●,2,60,flat,60,30.0
+692,Shroodle,Poison Jab,{D}●,2,20,flat,20,10.0
+693,Grafaiai,Miraculous Paint,{D}●,2,90,flat,90,45.0
+694,Steelix,Welcoming Tail,●●,2,40,flat,40,20.0
+694,Steelix,Skull Bash,{M}{M}●●,4,140,flat,140,35.0
+695,Mega Mawile ex,Gobble Down,{M}{M},2,80,multiply,160,80.0
+695,Mega Mawile ex,Huge Bite,{M}{M}●,3,260,flat,260,86.66666666666667
+696,Dialga,Beam,{M},1,30,flat,30,30.0
+696,Dialga,Chrono Burst,{M}{M}●,3,80,flat,80,26.666666666666668
+697,Tinkatink,Beat,{M},1,20,flat,20,20.0
+698,Tinkatuff,Light Punch,{M},1,30,flat,30,30.0
+699,Tinkaton,Windup Swing,{M},1,0,minus,0,0.0
+700,Gholdengo,All-You-Can-Grab,●,1,0,none,0,0.0
+700,Gholdengo,Speed Attack,{M}●●,3,100,flat,100,33.333333333333336
+701,Spearow,Pluck,●,1,10,flat,10,10.0
+702,Fearow,Repeating Drill,●,1,30,multiply,60,60.0
+703,Miltank,Bellyful of Milk,●●,2,0,none,0,0.0
+703,Miltank,Tackle,●●●,3,60,flat,60,20.0
+704,Yungoos,Collect,●,1,0,none,0,0.0
+704,Yungoos,Gnaw,●●,2,20,flat,20,10.0
+705,Gumshoos,Bite,●●,2,50,flat,50,25.0
+706,Tangela,Poison Powder,{G},1,0,none,0,0.0
+706,Tangela,Hook,{G}●●,3,30,flat,30,10.0
+707,Tangrowth,Absorb,{G}●,2,30,flat,30,15.0
+707,Tangrowth,Pumped-Up Whip,{G}{G}●●,4,120,flat,120,30.0
+708,Chikorita,Razor Leaf,{G},1,20,flat,20,20.0
+709,Bayleef,Push Down,{G}●,2,50,flat,50,25.0
+710,Meganium,Solar Beam,{G}{G}●●,4,140,flat,140,35.0
+711,Shuckle,Rollout,{G}●,2,30,flat,30,15.0
+712,Nincada,Scratch,●,1,20,flat,20,20.0
+713,Ninjask,U-turn,{G}●,2,90,flat,90,45.0
+714,Dhelmise,Earthen Power,{G}●,2,30,flat,30,15.0
+715,Litleo,Flare,{R}●,2,30,flat,30,15.0
+716,Pyroar,Searing Flame,{R}●●,3,70,flat,70,23.333333333333332
+717,Sizzlipede,Ram,{R},1,10,flat,10,10.0
+717,Sizzlipede,Combustion,{R}{R}●,3,50,flat,50,16.666666666666668
+718,Centiskorch,Coiling Crush,●●,2,50,flat,50,25.0
+718,Centiskorch,Heat Crawler,{R}{R}●●,4,140,flat,140,35.0
+719,Chi-Yu,Scorching Earth,{R},1,40,flat,40,40.0
+720,Mantine,Call for Family,●,1,0,none,0,0.0
+720,Mantine,Waterfall,{W}●,2,50,flat,50,25.0
+721,Kyogre,Riptide,{W},1,20,multiply,40,40.0
+721,Kyogre,Swirling Waves,{W}{W}●,3,130,flat,130,43.333333333333336
+722,Snover,Beat,{W},1,10,flat,10,10.0
+722,Snover,Icy Snow,{W}{W},2,30,flat,30,15.0
+723,Mega Abomasnow ex,Hammer-lanche,{W}{W},2,100,multiply,200,100.0
+723,Mega Abomasnow ex,Frost Barrier,{W}{W}{W},3,200,flat,200,66.66666666666667
+724,Clauncher,Wave Splash,{W}{W},2,50,flat,50,25.0
+725,Clawitzer,Aqua Launcher,{W}{W}{W},3,210,flat,210,70.0
+726,Sobble,Surprise Attack,{W},1,30,flat,30,30.0
+727,Drizzile,Double Stab,{W},1,30,multiply,60,60.0
+728,Inteleon,Bring Down,{W},1,0,none,0,0.0
+728,Inteleon,Water Shot,{W},1,110,flat,110,110.0
+729,Snom,Hide,{W},1,0,none,0,0.0
+730,Frosmoth,Chilling Wings,{W},1,0,none,0,0.0
+731,Eiscue,Freezing Headbutt,●,1,20,flat,20,20.0
+731,Eiscue,Tackle,{W}●●,3,90,flat,90,30.0
+732,Magnemite,Beam,{L},1,10,flat,10,10.0
+733,Magneton,Thunder Shock,{L},1,30,flat,30,30.0
+734,Magnezone,Upper Spark,{L},1,50,flat,50,50.0
+734,Magnezone,Flashing Bolt,{L}{L},2,160,flat,160,80.0
+735,Raikou,Electro Fall,{L}{L},2,30,flat,30,15.0
+736,Electrike,Thunder Jolt,{L},1,30,flat,30,30.0
+737,Mega Manectric ex,Flash Ray,{L}{L},2,120,flat,120,60.0
+737,Mega Manectric ex,Riotous Blasting,{L}{L}{L},3,200,flat,200,66.66666666666667
+738,Pachirisu,Electrified Incisors,{L},1,10,flat,10,10.0
+739,Helioptile,Double Scratch,●,1,10,multiply,20,20.0
+740,Heliolisk,Dazzle Blast,●,1,20,flat,20,20.0
+740,Heliolisk,Head Bolt,{L}●,2,70,flat,70,35.0
+741,Abra,Teleportation Attack,{P},1,10,flat,10,10.0
+742,Kadabra,Super Psy Bolt,{P},1,30,flat,30,30.0
+743,Alakazam,Powerful Hand,{P},1,0,none,0,0.0
+744,Jynx,Psychic,{P}{P},2,30,flat,30,15.0
+745,Ralts,Collect,●,1,0,none,0,0.0
+745,Ralts,Headbutt,{P},1,10,flat,10,10.0
+746,Kirlia,Call Sign,{P},1,0,none,0,0.0
+746,Kirlia,Psyshot,{P},1,30,flat,30,30.0
+747,Mega Gardevoir ex,Overflowing Wishes,{P},1,0,none,0,0.0
+747,Mega Gardevoir ex,Mega Symphonia,{P},1,50,multiply,100,100.0
+748,Shedinja,Damage Beat,{P},1,20,multiply,40,40.0
+749,Spoink,Triple Spin,{P},1,10,multiply,20,20.0
+750,Grumpig,Psychic Sphere,{P}●●,3,60,flat,60,20.0
+751,Xerneas,Geo Gate,{P},1,0,none,0,0.0
+751,Xerneas,Bright Horns,{P}{P}●,3,120,flat,120,40.0
+752,Greavard,Stampede,{P},1,10,flat,10,10.0
+752,Greavard,Take Down,{P}●,2,40,flat,40,20.0
+753,Houndstone,Horrifying Bite,{P},1,30,flat,30,30.0
+753,Houndstone,Hammer In,{P}{P}●,3,130,flat,130,43.333333333333336
+754,Mega Latias ex,Strafe,●,1,40,flat,40,40.0
+754,Mega Latias ex,Illusory Impulse,{R}{P}●,3,300,flat,300,100.0
+755,Latios,Dragon Claw,{W}{P}●,3,130,flat,130,43.333333333333336
+756,Mega Kangaskhan ex,Rapid-Fire Combo,●●●,3,200,flat,200,66.66666666666667
+757,Delibird,Quick Gift,●,1,0,none,0,0.0
+757,Delibird,Gentle Slap,●●,2,30,flat,30,15.0
+758,Buneary,Charm,●,1,0,none,0,0.0
+758,Buneary,Skip,●,1,10,flat,10,10.0
+759,Lopunny,Dashing Kick,●,1,0,none,0,0.0
+759,Lopunny,Spiral Kick,●●,2,60,flat,60,30.0
+760,Stufful,Light Punch,●,1,10,flat,10,10.0
+760,Stufful,Flop,●●,2,20,flat,20,10.0
+761,Bewear,Knuckle Punch,●●,2,50,flat,50,25.0
+761,Bewear,Hyper Lariat,●●●,3,100,flat,100,33.333333333333336
+762,Snubbull,Tackle,{P}●,2,20,flat,20,10.0
+763,Granbull,Bite,{P}●,2,50,flat,50,25.0
+763,Granbull,Finishing Blow,{P}{P}●,3,90,flat,90,30.0
+764,Cresselia,Swelling Light,{P},1,0,none,0,0.0
+764,Cresselia,Aurora Beam,{P}{P}●,3,90,flat,90,30.0
+765,Meloetta,Soothing Melody,{P},1,0,none,0,0.0
+765,Meloetta,Magical Shot,{P}●,2,50,flat,50,25.0
+766,Mega Diancie ex,Garland Ray,{P}{P},2,120,multiply,240,120.0
+767,Mimikyu,Call for Family,●,1,0,none,0,0.0
+767,Mimikyu,Scratch,{P},1,20,flat,20,20.0
+768,Milcery,Draining Kiss,{P},1,10,flat,10,10.0
+769,Alcremie,Sweet Circle,{P},1,20,multiply,40,40.0
+770,Gastly,Petty Grudge,{D},1,10,flat,10,10.0
+771,Haunter,Spooky Shot,{D},1,40,flat,40,40.0
+772,Mega Gengar ex,Void Gale,{D}{D},2,230,flat,230,115.0
+773,Murkrow,Ambush,{D},1,10,flat,10,10.0
+774,Honchkrow,Wind of Darkness,{D},1,30,flat,30,30.0
+774,Honchkrow,Sniping Feathers,{D}{D}●,3,0,none,0,0.0
+775,Sableye,Cocky Claw,{D},1,20,flat,20,20.0
+776,Absol,Allure,●,1,0,none,0,0.0
+776,Absol,Dark Cutter,{D}●,2,60,flat,60,30.0
+777,Eternatus,Shatter,{D}{D},2,50,flat,50,25.0
+777,Eternatus,Power Rush,{D}{D}{D},3,130,flat,130,43.333333333333336
+778,Oddish,Seed Bomb,{G},1,20,flat,20,20.0
+779,Gloom,Disperse Drool,{G},1,20,flat,20,20.0
+780,Vileplume,Pollen Bomb,{G},1,30,flat,30,30.0
+780,Vileplume,Lively Flower,{G},1,60,flat,60,60.0
+781,Mega Heracross ex,Juggernaut Horn,{G}{G},2,100,flat,100,50.0
+781,Mega Heracross ex,Mountain Ramming,{G}{G}{G},3,170,flat,170,56.666666666666664
+782,Lotad,Headbutt,{G}●,2,30,flat,30,15.0
+783,Lombre,Mega Drain,{G}●,2,30,flat,30,15.0
+784,Ludicolo,Lunge Out,{G}●,2,120,flat,120,60.0
+785,Genesect,Bug’s Cannon,{G},1,0,none,0,0.0
+785,Genesect,Speed Attack,{G}{G}●,3,110,flat,110,36.666666666666664
+786,Nymble,Flail Around,{G},1,10,multiply,20,20.0
+787,Lokix,Low Kick,{G},1,30,flat,30,30.0
+787,Lokix,Jumping Shot,●●●,3,150,flat,150,50.0
+788,Charmander,Live Coal,{R},1,20,flat,20,20.0
+789,Charmeleon,Steady Firebreathing,{R},1,40,flat,40,40.0
+790,Mega Charizard X ex,Inferno X,{R}{R},2,90,multiply,180,90.0
+791,Moltres,Fighting Wings,{R},1,20,flat,20,20.0
+792,Darumaka,Blaze Ball,●●●,3,10,flat,10,3.3333333333333335
+793,Darmanitan,Blaze Ball,●●●●,4,40,flat,40,10.0
+794,Reshiram,Combustion,{R},1,30,flat,30,30.0
+794,Reshiram,Burning Flare,{R}{R}{R}{R},4,240,flat,240,60.0
+795,Oricorio ex,Fire Wing,{R}{R}●,3,110,flat,110,36.666666666666664
+796,Charcadet,Gather Strength,{R},1,0,none,0,0.0
+796,Charcadet,Chop,{R},1,10,flat,10,10.0
+797,Ceruledge,Infernal Slash,{R},1,220,flat,220,220.0
+798,Seel,Bubble Drain,{W}●,2,20,flat,20,10.0
+799,Dewgong,Slam,{W}●,2,70,multiply,140,70.0
+800,Swinub,Stampede,●,1,10,flat,10,10.0
+800,Swinub,Icy Snow,{W}●,2,20,flat,20,10.0
+801,Piloswine,Rising Lunge,●●,2,30,flat,30,15.0
+801,Piloswine,Frost Smash,{W}●●,3,70,flat,70,23.333333333333332
+802,Mamoswine,Wreck,●●●,3,120,flat,120,40.0
+802,Mamoswine,Blizzard Edge,{W}●●●,4,200,flat,200,50.0
+803,Suicune,Crystal Fall,{W}{W},2,30,flat,30,15.0
+804,Piplup,Call for Support,●,1,0,none,0,0.0
+804,Piplup,Tackle,●●,2,20,flat,20,10.0
+805,Prinplup,Peck,●,1,20,flat,20,20.0
+805,Prinplup,Targeted Dive,●●●,3,0,none,0,0.0
+806,Rotom ex,Thunderbolt,{L}●,2,130,flat,130,65.0
+807,Yamper,Play Rough,{L}●,2,20,flat,20,10.0
+808,Boltund,Electric Run,{L}●,2,70,flat,70,35.0
+809,Pawmi,Growl,{L},1,0,none,0,0.0
+809,Pawmi,Tiny Charge,{L},1,10,flat,10,10.0
+810,Pawmo,Electric Punch,{L}{L},2,60,flat,60,30.0
+811,Pawmot,Voltaic Fist,{L}{L},2,130,flat,130,65.0
+812,Misdreavus,Petty Grudge,{P},1,20,flat,20,20.0
+813,Mismagius ex,Hexa-Magic,{P}{P},2,150,flat,150,75.0
+814,Cottonee,Collect,●,1,0,none,0,0.0
+815,Whimsicott,Healing Fluff,●,1,0,none,0,0.0
+815,Whimsicott,U-turn,{P},1,50,flat,50,50.0
+816,Zacian,Limit Break,{P}●,2,50,flat,50,25.0
+817,Bramblin,Sneaky Placement,{P},1,0,none,0,0.0
+818,Brambleghast,Psychic Sphere,{P}●●,3,80,flat,80,26.666666666666668
+819,Paldean Tauros,Raging Charge,{F},1,40,multiply,80,80.0
+819,Paldean Tauros,Double-Edge,{F}{F},2,70,flat,70,35.0
+820,Gligar,Poison Jab,{F},1,10,flat,10,10.0
+821,Gliscor,Poison Ring,{F},1,50,flat,50,50.0
+822,Trapinch,Double Headbutt,{F},1,10,multiply,20,20.0
+823,Vibrava,Super Vibration,{F}{F},2,60,flat,60,30.0
+824,Flygon,Cutting Wind,{F}{F},2,130,flat,130,65.0
+825,Sneasel,Dig Claws,{D},1,10,flat,10,10.0
+825,Sneasel,Scratch,{D}{D},2,30,flat,30,15.0
+826,Weavile,Retaliatory Claw,{D}{D},2,20,flat,20,10.0
+826,Weavile,Cut,{D}{D},2,60,flat,60,30.0
+827,Carvanha,Reckless Charge,{D},1,30,flat,30,30.0
+828,Mega Sharpedo ex,Greedy Fang,{D},1,70,flat,70,70.0
+828,Mega Sharpedo ex,Hungry Jaws,{D}{D},2,120,flat,120,60.0
+829,Seviper,Pitch-Black Fangs,{D}{D}{D},3,120,flat,120,40.0
+830,Sandile,Ram,{D},1,10,flat,10,10.0
+830,Sandile,Rear Kick,{D}●,2,20,flat,20,10.0
+831,Krokorok,Bite,{D},1,30,flat,30,30.0
+831,Krokorok,Confront,{D}●●,3,60,flat,60,20.0
+832,Krookodile,Vengeful Fang,{D},1,60,flat,60,60.0
+832,Krookodile,Hammer In,{D}●●●,4,160,flat,160,40.0
+833,Toxel,Call for Family,{D},1,0,none,0,0.0
+833,Toxel,Playful Kick,{D}●,2,20,flat,20,10.0
+834,Toxtricity,Gentle Slap,{D}{D}●,3,100,flat,100,33.333333333333336
+835,Empoleon ex,Iron Feathers,{M}{M}●,3,210,flat,210,70.0
+836,Bronzor,Iron Defense,●,1,0,none,0,0.0
+836,Bronzor,Rollout,●●●,3,30,flat,30,10.0
+837,Bronzong,Triple Draw,●,1,0,none,0,0.0
+837,Bronzong,Tool Drop,●●●,3,40,multiply,80,26.666666666666668
+838,Togedemaru,Find a Friend,●,1,0,none,0,0.0
+838,Togedemaru,Gnaw,{M},1,30,flat,30,30.0
+839,Duraludon,Hyper Beam,{M}{M}{M},3,70,flat,70,23.333333333333332
+840,Archaludon,Coated Attack,{M}{M}{M},3,120,flat,120,40.0
+841,Jigglypuff,Ball Roll,●,1,20,multiply,40,40.0
+842,Wigglytuff,Round,●●,2,40,multiply,80,40.0
+842,Wigglytuff,Seismic Toss,●●●,3,100,flat,100,33.333333333333336
+843,Aipom,Astonish,●●,2,20,flat,20,10.0
+844,Ambipom,Slap,●●,2,50,flat,50,25.0
+844,Ambipom,Dual Tail,●●●,3,0,none,0,0.0
+845,Smeargle,Energizing Sketch,●,1,0,none,0,0.0
+845,Smeargle,Hook,●●,2,40,flat,40,20.0
+846,Zigzagoon,Surprise Attack,●,1,30,flat,30,30.0
+847,Linoone,Slash,●,1,70,flat,70,70.0
+848,Buneary,Run Around,●,1,0,none,0,0.0
+848,Buneary,Kick,●●,2,20,flat,20,10.0
+849,Mega Lopunny ex,Gale Thrust,●,1,60,flat,60,60.0
+849,Mega Lopunny ex,Spiky Hopper,●●,2,160,flat,160,80.0
+850,Wurmple,Bug Bite,{G},1,20,flat,20,20.0
+851,Silcoon,Tackle,{G},1,30,flat,30,30.0
+852,Beautifly,Stun Spore,{G},1,40,flat,40,40.0
+852,Beautifly,Energy Straw,{G},1,80,multiply,160,160.0
+853,Cascoon,Trading Places,{G},1,0,none,0,0.0
+854,Dustox,Twilight Poison,{G}{G},2,100,flat,100,50.0
+855,Entei,Flare Fall,{R}{R},2,30,flat,30,15.0
+856,Numel,Combustion,{R}●,2,20,flat,20,10.0
+857,Camerupt,Roasting Burn,{R},1,110,flat,110,110.0
+857,Camerupt,Power Stomp,{R}●●●,4,170,flat,170,42.5
+858,Psyduck,Ram,●●,2,20,flat,20,10.0
+859,Golduck,Hydro Pump,●●●,3,60,flat,60,20.0
+860,Snorunt,Chilly,{W},1,10,flat,10,10.0
+861,Mega Froslass ex,Resentful Refrain,{W},1,50,multiply,100,100.0
+861,Mega Froslass ex,Absolute Snow,{W}●●,3,150,flat,150,50.0
+862,N's Vanillite,Call for Family,●,1,0,none,0,0.0
+862,N's Vanillite,Icy Snow,{W}●,2,20,flat,20,10.0
+863,N's Vanillish,Flop,●,1,20,flat,20,20.0
+863,N's Vanillish,Sheer Cold,{W}●●,3,60,flat,60,20.0
+864,N's Vanilluxe,Snow Coating,●●,2,0,none,0,0.0
+864,N's Vanilluxe,Blizzard,{W}●●,3,120,flat,120,40.0
+865,Snom,Icicle,{W},1,20,flat,20,20.0
+866,Frosmoth,Cold Cyclone,{W}{W},2,90,flat,90,45.0
+867,Glastrier,Ice Shot,{W},1,20,flat,20,20.0
+867,Glastrier,Frosty Typhoon,{W}{W}{W},3,130,flat,130,43.333333333333336
+868,Mega Eelektross ex,Split Bomb,{L}{L},2,0,none,0,0.0
+868,Mega Eelektross ex,Disaster Shock,{L}{L}{L},3,190,flat,190,63.333333333333336
+869,Stunfisk,Pouncing Trap,{L},1,30,flat,30,30.0
+870,Helioptile,Zap Kick,{L}●,2,30,flat,30,15.0
+871,Heliolisk,Powerful Bolt,{L}●●,3,70,multiply,140,46.666666666666664
+872,Tapu Koko,Fast Flight,{L},1,0,none,0,0.0
+872,Tapu Koko,Thunder Blast,{L}{L}●,3,130,flat,130,43.333333333333336
+873,Team Rocket's Exeggcute,Focused Wish,{P},1,10,flat,10,10.0
+874,Team Rocket's Exeggutor,Tri Kinesis,●●,2,0,none,0,0.0
+874,Team Rocket's Exeggutor,Double-Edge,{P}●●,3,150,flat,150,50.0
+875,Misdreavus,Ascension,{P},1,0,none,0,0.0
+876,Mismagius,Assassin’s Magic,{P}●,2,60,flat,60,30.0
+877,Rotom,Roto Call,●,1,0,none,0,0.0
+877,Rotom,Gadget Show,●●,2,30,multiply,60,30.0
+878,Hop's Phantump,Splashing Dodge,●,1,10,flat,10,10.0
+879,Hop's Trevenant,Horrifying Revenge,●,1,30,flat,30,30.0
+879,Hop's Trevenant,Corner,{P}●●,3,90,flat,90,30.0
+880,Spectrier,Spooky Shot,{P},1,30,flat,30,30.0
+880,Spectrier,Phantasmal Barrage,{P}{P}●,3,0,none,0,0.0
+881,Team Rocket's Diglett,Relentless Burrowing,{F},1,0,none,0,0.0
+882,Team Rocket's Dugtrio,Mud Shot,{F}●,2,50,flat,50,25.0
+883,Meditite,Collect,●,1,0,none,0,0.0
+883,Meditite,Gentle Slap,{F},1,10,flat,10,10.0
+884,Medicham,Seventh Kick,{F},1,150,flat,150,150.0
+885,Pancham,Reckless Charge,●,1,20,flat,20,20.0
+886,Mega Hawlucha ex,Somersault Dive,{F}{F}●,3,120,flat,120,40.0
+887,Rolycoly,Mud-Slap,{F},1,20,flat,20,20.0
+888,Carkol,Guard Press,{F},1,20,flat,20,20.0
+888,Carkol,Power Gem,{F}●●,3,60,flat,60,20.0
+889,Coalossal,Tar Cannon,{F},1,0,none,0,0.0
+889,Coalossal,Bulky Bump,{F}●●●,4,220,flat,220,55.0
+890,Okidogi,Light Punch,{F},1,20,flat,20,20.0
+890,Okidogi,Settle the Score,{F}{F}●,3,80,flat,80,26.666666666666668
+891,Team Rocket's Honchkrow,Rocket Feathers,●●,2,60,multiply,120,60.0
+891,Team Rocket's Honchkrow,Hammer In,{D}●●,3,100,flat,100,33.333333333333336
+892,Galarian Zigzagoon,Gnaw,{D},1,10,flat,10,10.0
+893,Galarian Linoone,Gnaw,{D},1,20,flat,20,20.0
+893,Galarian Linoone,Claw Slash,{D}●,2,50,flat,50,25.0
+894,Galarian Obstagoon,Scarring Shout,{D}●,2,70,multiply,140,70.0
+894,Galarian Obstagoon,Punk Smash,{D}●●,3,160,flat,160,53.333333333333336
+895,Scraggy,Knock Off,{D}●,2,20,flat,20,10.0
+896,Mega Scrafty ex,Outlaw Leg,{D}{D}●,3,160,flat,160,53.333333333333336
+897,Pangoro,Corkscrew Punch,{D},1,40,flat,40,40.0
+897,Pangoro,Master’s Punch,{D}{D}●,3,80,flat,80,26.666666666666668
+898,Pecharunt,Mochi Rush,{D},1,20,flat,20,20.0
+899,Pawniard,Push Down,{M},1,10,flat,10,10.0
+900,Bisharp,Rapid Draw,{M},1,50,flat,50,50.0
+901,Kingambit,Double-Edged Slash,{M}{M},2,180,flat,180,90.0
+902,Dratini,Headbutt,{W}{L},2,30,flat,30,15.0
+903,Dragonair,Tail Snap,{W}{L},2,60,flat,60,30.0
+904,Mega Dragonite ex,Ryuno Glide,{W}{L}{L},3,330,flat,330,110.0
+905,Rayquaza,Breakthrough Assault,{L}●,2,20,flat,20,10.0
+905,Rayquaza,Dragon Claw,{R}{L}●,3,130,flat,130,43.333333333333336
+906,N's Zekrom,Shred,●●●,3,70,flat,70,23.333333333333332
+906,N's Zekrom,Rampaging Thunder,{R}{L}{L}●,4,250,flat,250,62.5
+907,Noibat,Knickknack Carrying,●,1,0,none,0,0.0
+907,Noibat,Bite,{P}{D},2,30,flat,30,15.0
+908,Noivern,Agility,●●,2,40,flat,40,20.0
+908,Noivern,Enhanced Blade,{P}{D},2,70,flat,70,35.0
+909,Erika's Oddish,Reckless Charge,{G},1,30,flat,30,30.0
+910,Erika's Gloom,Poison Spray,{G}●,2,50,flat,50,25.0
+911,Erika's Vileplume ex,Bloom Powder,{G}{G}●,3,160,flat,160,53.333333333333336
+912,Erika's Bellsprout,Vine Slap,{G},1,20,flat,20,20.0
+913,Erika's Weepinbell,Melt,{G},1,30,flat,30,30.0
+913,Erika's Weepinbell,Leafy Cyclone,{G}●,2,70,flat,70,35.0
+914,Erika's Victreebel,Flower Garden Rondo,{G}●,2,40,multiply,80,40.0
+914,Erika's Victreebel,Solar Beam,{G}{G}●,3,130,flat,130,43.333333333333336
+915,Erika's Tangela,Bind,{G}●,2,50,flat,50,25.0
+916,Scyther,Cut Up,●,1,10,flat,10,10.0
+916,Scyther,Slashing Strike,●●,2,60,flat,60,30.0
+917,Chikorita,Growl,●,1,0,none,0,0.0
+917,Chikorita,Seed Bomb,{G}{G},2,30,flat,30,15.0
+918,Bayleef,Leaf Step,{G}{G},2,60,flat,60,30.0
+919,Mega Meganium ex,Giant Bouquet,●●●,3,70,flat,70,23.333333333333332
+920,Tapu Bulu,Wood Hammer,{G}{G}●●,4,220,flat,220,55.0
+921,Dipplin,Coated Attack,{G},1,20,flat,20,20.0
+922,Sprigatito,Tons of Treading,●,1,10,multiply,20,20.0
+923,Floragato,Magical Leaf,●●,2,30,flat,30,15.0
+924,Meowscarada,Rising Bloom,●●,2,90,flat,90,45.0
+925,Capsakid,Headbutt Bounce,●●,2,20,flat,20,10.0
+926,Charmander,Fire Claws,{R}●,2,30,flat,30,15.0
+927,Charmeleon,Heat Blast,{R}●,2,50,flat,50,25.0
+928,Mega Charizard Y ex,Explosion Y,{R}{R}●,3,0,none,0,0.0
+929,Magmar,Searing Flame,{R}●,2,30,flat,30,15.0
+930,Tepig,Steady Firebreathing,{R},1,20,flat,20,20.0
+931,Pignite,Super Singe,{R}{R}●,3,70,flat,70,23.333333333333332
+932,Mega Emboar ex,Crimson Blast,{R}{R}●,3,320,flat,320,106.66666666666667
+933,Larvesta,Ram,●,1,10,flat,10,10.0
+933,Larvesta,Steady Firebreathing,{R}●,2,20,flat,20,10.0
+934,Centiskorch,Billowing Heat Wave,{R},1,130,flat,130,130.0
+934,Centiskorch,Heat Blast,●●●,3,80,flat,80,26.666666666666668
+935,Fuecoco,Heat Burn,{R}●,2,20,flat,20,10.0
+936,Crocalor,Heat Breath,{R}●,2,30,flat,30,15.0
+937,Totodile,Slight Intrusion,{W}{W},2,40,flat,40,20.0
+938,Croconaw,Crunch,{W}{W},2,50,flat,50,25.0
+939,Mega Feraligatr ex,Mortal Crunch,{W}{W}●,3,200,flat,200,66.66666666666667
+940,Glalie,Damage Beat,{W},1,20,multiply,40,40.0
+940,Glalie,Crazy Headbutt,{W}●●,3,140,flat,140,46.666666666666664
+941,Spheal,Powder Snow,{W},1,10,flat,10,10.0
+942,Sealeo,Lunge Out,{W},1,30,flat,30,30.0
+942,Sealeo,Ice Ball,{W}{W},2,60,flat,60,30.0
+943,Walrein,Frigid Fangs,{W},1,60,flat,60,60.0
+943,Walrein,Megaton Fall,{W}{W},2,170,flat,170,85.0
+944,Regice ex,Regi Charge,●,1,0,none,0,0.0
+944,Regice ex,Ice Prison,{W}●●●,4,140,flat,140,35.0
+945,Froakie,Rain Splash,{W}●,2,20,flat,20,10.0
+946,Cramorant,Water Gun,{W},1,20,flat,20,20.0
+946,Cramorant,Spit Shot,●●●,3,0,none,0,0.0
+947,Quaxly,Aerial Ace,{W},1,10,flat,10,10.0
+948,Pikachu,Tail Smack,{L},1,10,flat,10,10.0
+948,Pikachu,Tiny Bolt,{L}●,2,30,flat,30,15.0
+949,Raichu,Quick Blow,{L},1,20,flat,20,20.0
+949,Raichu,Strong Volt,{L}{L}●,3,150,flat,150,50.0
+950,Magnemite,Lightning Ball,{L},1,20,flat,20,20.0
+951,Voltorb ex,Hundred-Hitting Ball,●●●,3,100,flat,100,33.333333333333336
+952,Zapdos,Follow-Up Bolt,{L}●,2,20,flat,20,10.0
+952,Zapdos,Drill Peck,{L}●●,3,80,flat,80,26.666666666666668
+953,Zapdos,Thunder Wave,{L},1,0,none,0,0.0
+953,Zapdos,Thunderbolt,{L}{L}●,3,190,flat,190,63.333333333333336
+954,Luxray ex,Piercing Gaze,●●,2,120,flat,120,60.0
+954,Luxray ex,Volt Strike,{L}{L},2,250,flat,250,125.0
+955,Helioptile,Collect,●,1,0,none,0,0.0
+955,Helioptile,Static Shock,{L},1,10,flat,10,10.0
+956,Zeraora,Combat Thunder,{L}●,2,20,flat,20,10.0
+957,Miraidon ex,Tera,,0,0,none,0,0.0
+957,Miraidon ex,Slashing Claw,{L},1,40,flat,40,40.0
+957,Miraidon ex,Hadron Spark,{L}{L}●,3,120,flat,120,40.0
+958,Clefable,Metronome,●●,2,0,none,0,0.0
+958,Clefable,Magical Shot,{P}●●,3,100,flat,100,33.333333333333336
+959,Togepi,Pound,●●,2,30,flat,30,15.0
+960,Togetic,Draining Kiss,●●,2,30,flat,30,15.0
+961,Marill,Hide,●,1,0,none,0,0.0
+961,Marill,Flop,{P}●,2,20,flat,20,10.0
+962,Azumarill ex,Energized Balloon,●●●,3,60,flat,60,20.0
+963,Shuppet,Spooky Shot,{P},1,20,flat,20,20.0
+964,Beheeyem,Cosmic Beatdown,{P},1,20,multiply,40,40.0
+965,Swirlix,Ram,{P},1,20,flat,20,20.0
+966,Slurpuff,Tackle,{P},1,40,flat,40,40.0
+966,Slurpuff,Magical Shot,{P}●,2,70,flat,70,35.0
+967,Fidough,Pleasant Aroma,●,1,0,none,0,0.0
+967,Fidough,Stampede,●,1,10,flat,10,10.0
+968,Dachsbun ex,Wonder Shine,●●,2,130,flat,130,65.0
+969,Scream Tail ex,Scream,●,1,0,none,0,0.0
+969,Scream Tail ex,Crunch,{P}●●,3,120,flat,120,40.0
+970,Fezandipiti,Energy Feather,{P},1,30,multiply,60,60.0
+971,Iron Boulder,Adjusted Horn,{P}●,2,170,flat,170,85.0
+972,Hitmontop,Spin and Draw,●,1,0,none,0,0.0
+972,Hitmontop,Low Kick,{F}●,2,50,flat,50,25.0
+973,Groudon,Hammer In,{F}{F}●,3,80,flat,80,26.666666666666668
+973,Groudon,Megaton Fall,{F}{F}●●,4,150,flat,150,37.5
+974,Riolu,Punch,{F}●,2,30,flat,30,15.0
+975,Stunfisk ex,Big Bite,{F},1,30,flat,30,30.0
+975,Stunfisk ex,Flopping Trap,{F}●●,3,100,flat,100,33.333333333333336
+976,Carbink,Counter Jewel,{F}{F}●,3,70,flat,70,23.333333333333332
+977,Crabrawler,Vise Grip,●●,2,20,flat,20,10.0
+977,Crabrawler,Crabhammer,●●●,3,50,flat,50,16.666666666666668
+978,Passimian,Coordinated Throwing,{F}●,2,20,multiply,40,20.0
+979,Koraidon ex,Tera,,0,0,none,0,0.0
+979,Koraidon ex,Orichalcum Fang,{F}●,2,50,flat,50,25.0
+979,Koraidon ex,Impact Blow,{F}{F}●,3,200,flat,200,66.66666666666667
+980,Venipede,Spit Poison,{D},1,0,none,0,0.0
+980,Venipede,Spinning Attack,{D}●●,3,40,flat,40,13.333333333333334
+981,Whirlipede,Poison Ring,{D},1,0,none,0,0.0
+981,Whirlipede,Spinning Attack,{D}●●,3,60,flat,60,20.0
+982,Scolipede,Dastardly Jab,{D}●,2,0,none,0,0.0
+982,Scolipede,Sludge Bomb,{D}●●,3,160,flat,160,53.333333333333336
+983,Vullaby,Flap,●●,2,20,flat,20,10.0
+984,Mandibuzz ex,Bone Shot,●●,2,0,none,0,0.0
+984,Mandibuzz ex,Vulture Claw,{D}●●,3,160,flat,160,53.333333333333336
+985,Hoopa,Filch,●,1,0,none,0,0.0
+985,Hoopa,Knuckle Impact,{D}{D}●,3,130,flat,130,43.333333333333336
+986,Brute Bonnet,Poison Spray,{D},1,0,none,0,0.0
+986,Brute Bonnet,Relentless Punches,{D}{D}{D},3,50,flat,50,16.666666666666668
+987,Mawile,Call for Family,●,1,0,none,0,0.0
+987,Mawile,Bite,{M}●●,3,90,flat,90,30.0
+988,Registeel ex,Regi Charge,●,1,0,none,0,0.0
+988,Registeel ex,Protecting Steel,{M}●●●,4,140,flat,140,35.0
+989,Bronzor,Shield Attack,{M}●,2,20,flat,20,10.0
+990,Togedemaru ex,Stun Needle,{M},1,20,flat,20,20.0
+990,Togedemaru ex,Spiky Rolling,{M}●,2,80,flat,80,40.0
+991,Melmetal,Hammer In,{M}{M}●,3,120,flat,120,40.0
+991,Melmetal,Iron Bash,{M}{M}{M}{M}●,5,230,flat,230,46.0
+992,Duraludon,Confront,{M}{M},2,50,flat,50,25.0
+992,Duraludon,Duralubeam,{M}{M}{M},3,130,flat,130,43.333333333333336
+993,Orthworm ex,Rock Tomb,●●●●,4,150,flat,150,37.5
+994,Fraxure,Dragon Pulse,{F}{M},2,80,flat,80,40.0
+995,Haxorus,Bring Down the Axe,{F},1,0,none,0,0.0
+995,Haxorus,Dragon Pulse,{F}{M},2,230,flat,230,115.0
+996,Larry's Dunsparce,Rising Lunge,●,1,10,flat,10,10.0
+997,Larry's Dudunsparce ex,Work Rush,●●●,3,80,multiply,160,53.333333333333336
+998,Slakoth,Take It Easy,●,1,0,none,0,0.0
+999,Vigoroth,Slashing Claw,●●,2,50,flat,50,25.0
+1000,Skitty,Cat Kick,●,1,20,flat,20,20.0
+1001,Delcatty,Cat Kick,●,1,40,flat,40,40.0
+1001,Delcatty,Energy Crush,●●,2,40,multiply,80,40.0
+1002,Zangoose ex,Spike Draw,●,1,20,flat,20,20.0
+1002,Zangoose ex,Wild Scissors,●●●,3,180,flat,180,60.0
+1003,Larry's Starly,Minor Errand-Running,●,1,0,none,0,0.0
+1003,Larry's Starly,Glide,●,1,10,flat,10,10.0
+1004,Larry's Staravia,Flap,●,1,20,flat,20,20.0
+1004,Larry's Staravia,Razor Wing,●●,2,50,flat,50,25.0
+1005,Larry's Staraptor,Facade,●,1,60,flat,60,60.0
+1005,Larry's Staraptor,Feathery Strike,●●●,3,150,flat,150,50.0
+1006,Mega Audino ex,Kaleidowaltz,●,1,0,none,0,0.0
+1006,Mega Audino ex,Ear Force,●●●,3,20,flat,20,6.666666666666667
+1007,Larry's Rufflet,Peck the Wound,●●,2,20,flat,20,10.0
+1008,Larry's Braviary,Clutch,●●,2,50,flat,50,25.0
+1008,Larry's Braviary,Brave Bird,●●●,3,120,flat,120,40.0
+1009,Larry's Komala,Dozing Draw,●,1,0,none,0,0.0
+1010,Drampa,Gentle Slap,●●,2,50,flat,50,25.0
+1010,Drampa,Dragon Strike,●●●,3,120,flat,120,40.0
+1011,Spinarak,Gooey Thread,{G},1,10,flat,10,10.0
+1012,Ariados,Poison Ring,{G},1,50,flat,50,50.0
+1013,Shaymin,Send Flowers,{G},1,0,none,0,0.0
+1013,Shaymin,Leaf Step,{G},1,30,flat,30,30.0
+1014,Snivy,Reckless Charge,{G},1,30,flat,30,30.0
+1015,Servine,Solar Cutter,{G},1,40,flat,40,40.0
+1016,Serperior,Regal Command,{G},1,20,multiply,40,40.0
+1016,Serperior,Solar Coiling,{G}{G}{G},3,100,flat,100,33.333333333333336
+1017,Scatterbug,Gnaw,{G},1,20,flat,20,20.0
+1018,Spewpa,Hide,{G},1,0,none,0,0.0
+1019,Vivillon,Blow Through,{G},1,60,flat,60,60.0
+1020,Rowlet,Find a Friend,{G},1,0,none,0,0.0
+1020,Rowlet,Tackle,●●●,3,30,flat,30,10.0
+1021,Dartrix,Leafage,{G},1,20,flat,20,20.0
+1021,Dartrix,Feather Shot,●●●,3,0,none,0,0.0
+1022,Decidueye ex,Crushing Arrow,{G}●●●,4,240,flat,240,60.0
+1023,Fletchinder,Flare,{R}{R},2,60,flat,60,30.0
+1024,Talonflame,Fire Wing,{R}{R},2,110,flat,110,55.0
+1025,Salandit,Fire Claws,{R},1,20,flat,20,20.0
+1026,Salazzle ex,Nasty Plot,{R},1,0,none,0,0.0
+1026,Salazzle ex,Dire Nails,{R}{R},2,100,flat,100,50.0
+1027,Turtonator,Heat Breath,{R}{R}●,3,80,flat,80,26.666666666666668
+1028,Seel,Rain Splash,{W},1,10,flat,10,10.0
+1028,Seel,Wave Splash,{W}{W},2,30,flat,30,15.0
+1029,Dewgong,Wave Splash,{W}{W},2,60,flat,60,30.0
+1030,Staryu,Water Gun,{W},1,20,flat,20,20.0
+1031,Mega Starmie ex,Jetting Blow,{W},1,120,flat,120,120.0
+1031,Mega Starmie ex,Nebula Beam,●●●,3,210,flat,210,70.0
+1032,Amaura,Icy Wind,{W}●,2,50,flat,50,25.0
+1033,Aurorus,Freezing Chill,{W}{W}●,3,150,flat,150,50.0
+1034,Volcanion,Strength,{W}●,2,50,flat,50,25.0
+1034,Volcanion,Powerful Steam,{W}{W}●,3,90,multiply,180,60.0
+1035,Shinx,Double Scratch,{L},1,10,multiply,20,20.0
+1036,Luxio,Static Shock,{L}●,2,40,flat,40,20.0
+1037,Luxray,Incessant Onslaught,{L}●,2,70,multiply,140,70.0
+1037,Luxray,Strong Volt,{L}●●,3,200,flat,200,66.66666666666667
+1038,Dedenne,Tail Generator,{L},1,0,none,0,0.0
+1038,Dedenne,Thunder Shock,{L}●,2,30,flat,30,15.0
+1039,Clefairy,Follow Me,{P},1,0,none,0,0.0
+1039,Clefairy,Flop,{P}{P},2,30,flat,30,15.0
+1040,Mega Clefable ex,Shooting Moons,{P}{P},2,120,flat,120,60.0
+1041,Mawile,Double Eater,{P}●,2,60,multiply,120,60.0
+1042,Espurr,Nap,●,1,0,none,0,0.0
+1042,Espurr,Stampede,{P},1,10,flat,10,10.0
+1043,Meowstic,Perplex,{P},1,0,none,0,0.0
+1043,Meowstic,Psychic,{P},1,30,flat,30,30.0
+1044,Spritzee,Sweet Scent,●,1,0,none,0,0.0
+1044,Spritzee,Ram,{P},1,10,flat,10,10.0
+1045,Aromatisse,Draining Kiss,{P}●,2,50,flat,50,25.0
+1046,Nosepass,Rolling Rocks,{F}{F},2,40,flat,40,20.0
+1047,Probopass,Rolling Rocks,{F}{F},2,60,flat,60,30.0
+1047,Probopass,Obliterating Nose,{F}{F}{F}●,4,260,flat,260,65.0
+1048,Hippopotas,Sand Attack,{F},1,10,flat,10,10.0
+1048,Hippopotas,Bite,{F}●●,3,60,flat,60,20.0
+1049,Hippowdon,Twister Spewing,{F}{F}●,3,80,flat,80,26.666666666666668
+1049,Hippowdon,Heavy Impact,{F}{F}●●,4,130,flat,130,32.5
+1050,Landorus,Rock Tumble,{F}{F},2,50,flat,50,25.0
+1050,Landorus,Screw Knuckle,{F}{F}●,3,120,flat,120,40.0
+1051,Binacle,Double Draw,{F},1,0,none,0,0.0
+1051,Binacle,Scratch,{F}{F},2,30,flat,30,15.0
+1052,Barbaracle,Hammer In,{F}{F}●,3,80,flat,80,26.666666666666668
+1053,Tyrunt,Get Angry,{F}●,2,20,multiply,40,20.0
+1054,Tyrantrum,Wreak Havoc,{F}●,2,160,flat,160,80.0
+1055,Hawlucha,Vengeful Kick,{F},1,30,flat,30,30.0
+1056,Mega Zygarde ex,Gaia Wave,{F}{F}{F},3,200,flat,200,66.66666666666667
+1056,Mega Zygarde ex,Nullifying Zero,{F}{F}{F}{F}{F},5,0,none,0,0.0
+1057,Gastly,Surprise Attack,{D},1,30,flat,30,30.0
+1058,Haunter,Haunt,{D},1,0,none,0,0.0
+1059,Gengar,Mind Jack,{D},1,10,flat,10,10.0
+1060,Skorupi,Poison Jab,{D}{D},2,20,flat,20,10.0
+1061,Drapion,Wrack Down,{D}{D},2,60,flat,60,30.0
+1061,Drapion,Hazardous Tail,{D}{D}{D},3,100,flat,100,33.333333333333336
+1062,Yveltal ex,Soul Destroyer,{D}{D}●,3,0,none,0,0.0
+1062,Yveltal ex,Dark Strike,{D}{D}●,3,210,flat,210,70.0
+1063,Chien-Pao,Strafe,{D},1,20,flat,20,20.0
+1063,Chien-Pao,Rising Blade,{D}{D}●,3,80,flat,80,26.666666666666668
+1064,Mega Skarmory ex,Sonic Ripper,{M}{M}●,3,0,none,0,0.0
+1065,Honedge,Cut,●,1,10,flat,10,10.0
+1066,Doublade,Weaponized Swords,●●,2,60,multiply,120,60.0
+1067,Aegislash,Slash,●●●,3,80,flat,80,26.666666666666668
+1067,Aegislash,Metal Slash,{M}●●●,4,230,flat,230,57.5
+1068,Klefki,Memory Lock,{M},1,30,flat,30,30.0
+1069,Rattata,Take Down,●,1,30,flat,30,30.0
+1070,Raticate,Scrape Off,●,1,20,flat,20,20.0
+1070,Raticate,Retaliatory Incisors,●,1,40,multiply,80,80.0
+1071,Meowth ex,Tuck Tail,●●●,3,60,flat,60,20.0
+1072,Snorlax,Gormandizer,●,1,0,none,0,0.0
+1072,Snorlax,Collapse,●●●●,4,160,flat,160,40.0
+1073,Bunnelby,Smash Kick,●,1,10,flat,10,10.0
+1074,Diggersby,Earthquake,●,1,140,flat,140,140.0
+1074,Diggersby,Whap Down,●●●,3,100,flat,100,33.333333333333336
+1075,Fletchling,Chirp,●,1,0,none,0,0.0
+1075,Fletchling,Peck,●●,2,20,flat,20,10.0
+1076,Furfrou,Hand Trim,●,1,0,none,0,0.0
+1076,Furfrou,Headbutt,●,1,30,flat,30,30.0

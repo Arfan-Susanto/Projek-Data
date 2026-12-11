@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pdf
+.venv/
+.DS_Store
+hasil_render/
+EN_Card_Data.csv
+EN Card Data.csv

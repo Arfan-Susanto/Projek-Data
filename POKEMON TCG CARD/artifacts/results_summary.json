@@ -1,0 +1,39 @@
+{
+ "rl": {
+  "best_config": {
+   "state": "kaya",
+   "shape": 0.6,
+   "alpha": 0.05,
+   "gamma": 0.97,
+   "eps_min": 0.1
+  },
+  "q_learning_manual": 0.543,
+  "q_learning_unseen": 0.543,
+  "random": 0.491,
+  "always_aggro": 0.552,
+  "ci95": 0.027,
+  "states_visited": 486
+ },
+ "round_robin": {
+  "strongest": "Psychic",
+  "weakest": "Fighting",
+  "spearman_weakness_ablation": 0.98,
+  "ranking_deck": {
+   "Psychic": 0.746,
+   "Metal": 0.564,
+   "Water": 0.551,
+   "Fire": 0.499,
+   "Darkness": 0.493,
+   "Lightning": 0.366,
+   "Grass": 0.346,
+   "Fighting": 0.339
+  }
+ },
+ "config": {
+  "seed": 42,
+  "fast_mode": false,
+  "multiply_factor": 2,
+  "rl_episodes": 20000,
+  "tune_episodes": 8000
+ }
+}

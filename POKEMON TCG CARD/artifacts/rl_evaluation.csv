@@ -1,0 +1,6 @@
+Policy,Deck manual,±CI (manual),Deck tak terlihat,±CI (tak terlihat)
+Acak,0.4906,0.0274,0.5203,0.0274
+Heuristik (mirror),0.5117,0.0274,0.5164,0.0274
+Selalu Aggro,0.5516,0.0272,0.575,0.0271
+Selalu Setup,0.457,0.0273,0.4281,0.0271
+Q-Learning,0.543,0.0273,0.543,0.0273
